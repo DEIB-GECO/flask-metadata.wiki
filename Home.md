@@ -1,6 +1,13 @@
 Welcome to Metadata-based semantic search server for genomic datasets Wiki Page!
 
-The help pages must include information on how to interpret the results returned by the web server. 
+The interface is composed by several modules which we describe in the following pages:
+* Top menu bar
+* Search interface
+* Results table
+* [Graph view](User-Feedback)
+
+Items resulting from a search can be downloaded with the procedure described in Download Function
+
 
 ## Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari |
