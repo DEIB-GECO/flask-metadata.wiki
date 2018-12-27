@@ -1,0 +1,7 @@
+- it is updated at each time query is changed
+- overall count shown at the bottom (242920 items found) --> status bar
+- for performance and readability reasons only up to 100 items are shown at time in the table
+- possible tabs: TABLE, DATASET COUNT, SOURCE COUNT
+- TABLE description
+- DATASET COUNT description
+- SOURCE COUNT description
