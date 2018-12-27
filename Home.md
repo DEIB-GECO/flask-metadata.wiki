@@ -9,7 +9,7 @@ The search server interface is composed by several modules, described in the fol
 Items resulting from a search can be downloaded with the procedure described in the page [Download files](Download-files)
 
 
-## Website's browser compatibility
+### Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari |
 | --- | --- | --- | --- | --- |
 | Linux	CentOS 7 |	71.0.3578.98 |	64.0 |	n/a |	n/a |
