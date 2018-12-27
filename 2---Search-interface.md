@@ -21,9 +21,6 @@
 <img src="images/search_board_predefined_3.png" align="center" height="200" width="100">
 </a>
 
-![](images/search_board_predefined_3.png)
-
-
 - functionality: Synonym (upper right corner) --> the synonyms is controlling both the available values in the attributes drop-downs and also impacts the query results shown in the tables...
 
 ![enable_synonym](images/enable_synonym.png "enable_synonym")
