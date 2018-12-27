@@ -1,10 +1,10 @@
 Welcome to Metadata-based semantic search server for genomic datasets Wiki Page!
 
 The interface is composed by several modules which we describe in the following pages:
-* Top menu bar
-* Search interface
-* Results table
-* [Graph view](User-Feedback)
+* [Top menu bar](Top-menu-bar)
+* [Search interface](Search-interface)
+* [Results table](Results-table)
+* [Graph view](Graph-view)
 
 Items resulting from a search can be downloaded with the procedure described in Download Function
 
