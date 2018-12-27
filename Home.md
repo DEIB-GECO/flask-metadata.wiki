@@ -5,7 +5,8 @@ The help pages must include information on how to interpret the results returned
 ## Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari |
 | --- | --- | --- | --- | --- |
-| Linux	CentOS 7 |	not tested |	61.0 |	n/a |	n/a |
-| MacOS	HighSierra |	not tested | 61.0 |	n/a |	12.0 |
-| Windows 10 |	not tested |	61.0 |	42.17134.1.0 |	n/a |
+| Linux	CentOS 7 |	71.0.3578.98 |	64.0 |	n/a |	n/a |
+| MacOS	HighSierra |	71.0.3578.98 | 64.0 |	n/a |	12.0.2 |
+| Windows 10 |	71.0.3578.98 |	64.0 |	not tested |	n/a |
 
+Note that IE11 and Safari 9 are supported only with polyfill, while IE9 / IE10 are not supported.
