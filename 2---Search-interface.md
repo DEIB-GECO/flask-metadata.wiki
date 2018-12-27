@@ -17,7 +17,7 @@
 
 ![search_board_predefined_2](images/search_board_predefined_2.png "search_board_predefined_2")
 
-<a href="url"><img src="images/search_board_predefined_3.png" align="left" height="48" width="48"></a>
+<a href="url"><img src="images/search_board_predefined_3.png" align="left" height="100" width="100"></a>
 
 
 ![search_board_predefined_3](images/search_board_predefined_3.png "search_board_predefined_3")
