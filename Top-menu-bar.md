@@ -1,5 +1,0 @@
-- RepositoryViewer
-- GMQL
-- API DOC
-- WIKI
-- Contact

@@ -5,3 +5,10 @@
 - TABLE description
 - DATASET COUNT description
 - SOURCE COUNT description
+
+
+For each row, linkable elements: (if they are available)
+- extra information (pairs) --> search functionality both on keys and values
+- graph view 
+- sourceURL link
+- localURL link

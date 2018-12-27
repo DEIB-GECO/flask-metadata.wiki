@@ -1,6 +1,0 @@
-- explain that for each entity (row) there are possible attributes from which to chose (columns)
-- queries are disjunctive over the possible values on a single attribute
-- queries are conjunctive over different attributes
-- Selected query field (to show in a single point which values have been selected)
-- functionality: Example queries (predefined) --> be patient. Results take some seconds ...
-- functionality: Synonym (upper right corner) --> the synonyms is controlling both the available values in the attributes drop-downs and also impacts the query results shown in the tables...
