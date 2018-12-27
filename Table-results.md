@@ -1,0 +1,1 @@
+For each row, linkable elements: (if they are available)
