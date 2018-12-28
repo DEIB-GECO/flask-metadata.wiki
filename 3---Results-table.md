@@ -39,14 +39,20 @@ number segments”, “gene expression quantification”)
 “narrowPeak”, “broadPeak”)
 - Assembly: reference genome alignment of the item
 - Is Annotation: boolean value to denote an item containing experimental data (i.e., Is Annotation = false) or an item containing annotation information (i.e., Is Annotation = true)
-- Technique: the assay 
-- Feature
-- Target
-- Antibody
+- Technique: the assay used to perform the experiment from which the item is derived (e.g., “Chip-seq”, “Dnase-seq”,
+“RRBS”)
+- Feature: the specific genomic aspect described by the experiment (e.g., “Copy Number Variation”, “Histone Modification”, “Transcription Factor”)
+- Target: the target gene or protein of an epigenomic experiment
+- Antibody: the antibody used in the experiment
 
 ### Dataset Count
+This tab shows the number of items aggregated by dataset name.
+Results can be ordered by both Dataset name and Count number of available items.
+For the example query, 192 elements are available from CISTROME datasets, 123 from ENCODE, 90 from ROADMAP EPIGENOMICS, and 4 from the TADS datasets.
 ![dataset_count](images/dataset_count.png "dataset_count")
 
 ### Source Count
+As in the Dataset Count tab, results can be ordered by both columns.
+The result for the example query is below:
 ![source_count](images/source_count.png "source_count")
 
