@@ -8,7 +8,19 @@ the result is:
 
 ![result_table](images/result_table.png "result_table")
 
-- overall count shown at the bottom (242920 items found) --> status bar
+The overall count (e.g., 409) is shown in the top left corner of the table.
+
+The blue top bar allows to select three possible tabs:
+* Result Items: a description of the found items, each corresponding to a genomic region data file;
+* Source Count: number of items aggregated by origin data source;
+* Dataset Count: number of items aggregated by datasets in which they are stored in our system (the user can perform queries on these items by using our query engine )
+
+![GMQL](http://genomic.elet.polimi.it/gmql-rest/ "GMQLskjaksj")
+
+
+
+
+
 - for performance and readability reasons only up to 1000 items are shown at time in the table
 - possible tabs: TABLE, DATASET COUNT, SOURCE COUNT
 - TABLE description
