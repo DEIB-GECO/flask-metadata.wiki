@@ -25,6 +25,14 @@ For each row, linkable elements: (if they are available)
 - localURL link
 ![result_table](images/result_table.png "result_table")
 
+![one_line_graph](images/result_table.png "one_line_graph")
+
+![one_line_pairs](images/result_table.png "one_line_pairs")
+
+![one_line_local](images/result_table.png "one_line_local")
+
+![one_line_source](images/result_table.png "one_line_source")
+
 ### Dataset Count
 ![result_table](images/result_table.png "result_table")
 
