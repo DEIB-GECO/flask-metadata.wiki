@@ -1,6 +1,9 @@
+
+
 - explain that for each entity (row) there are possible attributes from which to chose (columns)
 
-![search_board_general](images/search_board_general.png "search_board_general")
+
+![search_interface](images/search_interface.png "search_interface")
 
 - queries are disjunctive over the possible values on a single attribute
 - queries are conjunctive over different attributes
