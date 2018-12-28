@@ -18,6 +18,16 @@ The blue top bar allows to select three possible tabs:
 ### Result Items
 Note that for performance and readability reasons only up to 1000 items are shown at time in the table
 
+- Graph
+- Extra
+- Source ID
+- Content type
+- Platform
+- Pipeline
+Source URI
+- Local URI
+- Dataset
+
 For each row, linkable elements: (if they are available)
 - extra information (pairs) --> search functionality both on keys and values
 - graph view 
