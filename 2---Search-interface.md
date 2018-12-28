@@ -1,4 +1,7 @@
+
+
 - explain that for each entity (row) there are possible attributes from which to chose (columns)
+
 
 ![search_board_general](images/search_board_general.png "search_board_general")
 
