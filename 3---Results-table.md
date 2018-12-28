@@ -28,30 +28,21 @@ Note that on the top right corner the user can access a search functionality whi
 - Platform: platform used for production of raw data files from which the processed item is derived
 - Pipeline: analysis steps used for the production of the processed items and the files from which it is derived
 - Source URI: clickable link to download files from the origin source (or to access the origin web page, when a link is not available)
-
-- Local URI
-- Dataset
-- Data Type
-- File Format
-- Assembly
-- Is Annotation
-- Technique
+![one_line_source](images/one_line_source.png "one_line_source")
+- Local URI: clickable link to download the region data file corresponding to the selected item from our system, when available
+![one_line_local](images/one_line_local.png "one_line_local")
+- Dataset: the name of the dataset containing the item in our system, useful to aggregate homogeneous items with common properties
+- Data Type: description of the specific kind of genomic data
+contained in the items of such dataset (e.g., “peaks”, “copy
+number segments”, “gene expression quantification”)
+- File Format: the item data file format (e.g., “bed”,
+“narrowPeak”, “broadPeak”)
+- Assembly: reference genome alignment of the item
+- Is Annotation: boolean value to denote an item containing experimental data (i.e., Is Annotation = false) or an item containing annotation information (i.e., Is Annotation = true)
+- Technique: the assay 
 - Feature
 - Target
 - Antibody
-
-For each row, linkable elements: (if they are available)
-
-
-
-
-
-
-
-
-![one_line_local](images/one_line_local.png "one_line_local")
-
-![one_line_source](images/one_line_source.png "one_line_source")
 
 ### Dataset Count
 ![dataset_count](images/dataset_count.png "dataset_count")
