@@ -1,5 +1,7 @@
+Each time the choice for attribute values is changed in the search interface (i.e., either a value is added or removed, in any of the available dropdowns) the results table is comput
+
 - it is updated at each time query is changed
-![search_board_general](images/search_board_general.png "search_board_general")
+![search_interface](images/search_interface.png "search_interface")
 
 - overall count shown at the bottom (242920 items found) --> status bar
 - for performance and readability reasons only up to 100 items are shown at time in the table
