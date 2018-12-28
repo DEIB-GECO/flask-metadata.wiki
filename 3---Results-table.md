@@ -59,5 +59,5 @@ As in the Dataset Count tab, results can be ordered by both columns.
 The result for the example query is below:
 
 <a href="source_count">
-<img src="images/source_count.png" align="center" height="400" width="500">
+<img src="images/source_count.png" align="center" height="300" width="500">
 </a>
