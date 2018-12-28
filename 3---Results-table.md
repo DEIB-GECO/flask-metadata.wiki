@@ -8,7 +8,7 @@ the result is:
 
 ![result_table](images/result_table.png "result_table")
 
-The overall count (e.g., 409) is shown in the top left corner of the table.
+The overall count (e.g., 409) is shown in the top left corner of the table and in the status bar. In the bottom part of the table the user can select how many rows 
 
 The blue top bar allows to select three possible tabs:
 * Result Items: a description of the found items, each corresponding to a genomic region data file;
