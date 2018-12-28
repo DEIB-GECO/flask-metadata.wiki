@@ -1,12 +1,13 @@
-Welcome to the Wiki Page of "Metadata-based semantic search server for genomic datasets"!
+We implemented a Metadata-based semantic search server for genomic datasets.
+Welcome to the Wiki Page of our project!
 
-The search server interface is composed by several modules, described in the following:
-* [Top menu bar](Top-menu-bar)
-* [Search interface](Search-interface)
-* [Results table](Results-table)
-* [Graph view](Graph-view)
+The search server interface is composed by several modules, described in the following pages:
+* [Top menu bar](1---Top-menu-bar)
+* [Search interface](2---Search-interface)
+* [Results table](3---Results-table)
+* [Graph view](4---Graph-view)
 
-Items resulting from a search can be downloaded with the procedure described in the page [Download files](Download-files)
+Items resulting from a search can be downloaded with the procedure described in the page [Download files](5---Download-files)
 
 
 ### Website's browser compatibility

@@ -17,7 +17,9 @@
 
 ![search_board_predefined_2](images/search_board_predefined_2.png "search_board_predefined_2")
 
-![search_board_predefined_3](images/search_board_predefined_3.png "search_board_predefined_3")
+<a href="search_board_predefined_3">
+<img src="images/search_board_predefined_3.png" align="center" height="200" width="100">
+</a>
 
 - functionality: Synonym (upper right corner) --> the synonyms is controlling both the available values in the attributes drop-downs and also impacts the query results shown in the tables...
 
