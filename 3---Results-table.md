@@ -13,23 +13,21 @@ The overall count (e.g., 409) is shown in the top left corner of the table.
 The blue top bar allows to select three possible tabs:
 * Result Items: a description of the found items, each corresponding to a genomic region data file;
 * Source Count: number of items aggregated by origin data source;
-* Dataset Count: number of items aggregated by datasets in which they are stored in our system (the user can perform queries on these items by using our query engine at: )
+* Dataset Count: number of items aggregated by datasets in which they are stored in our system (the user can perform queries on these items by using our query engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/))
 
-[GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/)
-
-
-
-
-
-- for performance and readability reasons only up to 1000 items are shown at time in the table
-- possible tabs: TABLE, DATASET COUNT, SOURCE COUNT
-- TABLE description
-- DATASET COUNT description
-- SOURCE COUNT description
-
+### Result Items
+Note that for performance and readability reasons only up to 1000 items are shown at time in the table
 
 For each row, linkable elements: (if they are available)
 - extra information (pairs) --> search functionality both on keys and values
 - graph view 
 - sourceURL link
 - localURL link
+
+
+### Dataset Count
+
+
+### Source Count
+
+
