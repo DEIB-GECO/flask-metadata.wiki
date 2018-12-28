@@ -23,11 +23,11 @@ For each row, linkable elements: (if they are available)
 - graph view 
 - sourceURL link
 - localURL link
-
+![result_table](images/result_table.png "result_table")
 
 ### Dataset Count
-
+![result_table](images/result_table.png "result_table")
 
 ### Source Count
-
+![result_table](images/result_table.png "result_table")
 
