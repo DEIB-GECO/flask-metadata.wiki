@@ -3,7 +3,7 @@ The top bar has the following appearance:
 
 All words are clickable:
 
-* RepositoryViewer: 
+* RepositoryViewer: goes back to main search page
 * GMQL: opens the GenoMetric Query Language (GMQL) interface, our high-level, declarative language which allows to write queries to process globally the integrated datasets
 * API DOC: opens the API documentation
 * WIKI: opens this same wiki documentation
