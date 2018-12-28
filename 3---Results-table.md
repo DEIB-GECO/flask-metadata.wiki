@@ -51,7 +51,7 @@ Results can be ordered by both Dataset name and Count number of available items.
 For the example query, 192 elements are available from CISTROME datasets, 123 from ENCODE, 90 from ROADMAP EPIGENOMICS, and 4 from the TADS datasets.
 
 <a href="dataset_count">
-<img src="images/dataset_count.png" align="center" height="400" width="470">
+<img src="images/dataset_count.png" align="center" height="420" width="470">
 </a>
 
 ### Source Count
