@@ -8,7 +8,9 @@ the result is:
 
 ![result_table](images/result_table.png "result_table")
 
-The overall count (e.g., 409) is shown in the top left corner of the table and in the status bar. In the bottom part of the table the user can select how many rows should be visible in the page. Other pages can be visualized using the left/right arrows.
+The count of visible items (in the example, 409) is shown in the top left corner of the table
+In the bottom part of the table the user can select how many rows should be visible in the page. Other pages can be visualized using the left/right arrows.
+For performance and readability reasons only up to 1000 items are shown at time in the table. Therefore, in the status bar (bottom of the page) we instead show the total number of retrieved items (in this case, 409, but in general can be higher than 1000).
 
 The blue top bar allows to select three possible tabs:
 * Result Items: a description of the found items, each corresponding to a genomic region data file;
