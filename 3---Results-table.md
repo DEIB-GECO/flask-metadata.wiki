@@ -13,9 +13,9 @@ In the bottom part of the table the user can select how many rows should be visi
 For performance and readability reasons, only up to 1000 items at most are shown at time in the table. Therefore, in the status bar (bottom of the page) we instead show the total number of retrieved items (in this case, 409, but in general it can be higher than 1000).
 
 The blue top bar allows the user to select three possible tabs:
-* Result Items: a description of the found items, each corresponding to a genomic region data file;
-* Source Count: number of items aggregated by origin data source;
-* Dataset Count: number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/))
+* RESULT ITEMS: a description of the found items, each corresponding to a genomic region data file;
+* SOURCE COUNT: number of items aggregated by origin data source;
+* DATASET COUNT: number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/))
 
 ### Result Items
 Note that for performance and readability reasons only up to 1000 items are shown at time in the table. 
