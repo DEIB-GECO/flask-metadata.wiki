@@ -18,7 +18,7 @@ The blue top bar allows to select three possible tabs:
 ### Result Items
 Note that for performance and readability reasons only up to 1000 items are shown at time in the table. 
 For each item, when available, we provide the following fields:
-- Graph: clickable link to visualize a Neo4J graph-based representation of the item's information
+- Graph: clickable link to visualize a Neo4J graph-based representation of the item's information, described in the page [Graph view](4---Graph-view)
 ![one_line_graph](images/one_line_graph.png "one_line_graph")
 - Extra: clickable link to visualize the complete list of metadata attribute-value pairs available for the items, retrieved from the source or calculated by our system
 ![one_line_pairs](images/one_line_pairs.png "one_line_pairs")
