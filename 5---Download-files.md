@@ -11,7 +11,7 @@ Alternatively, we provide a functionality to download multiple files together in
 In the Result Item tab of the results table, a download button is available in the right upper corner. When pressed, the following window is shown:
 
 <a href="download_function">
-<img src="images/download_function.png" align="center" height="200" width="100">
+<img src="images/download_function.png" align="center" height="200" width="400">
 </a>
 
 By clicking on the Download button in the window left bottom corner, the user downloads a txt file which contains the URLs to download the files selected by the performed query. 
