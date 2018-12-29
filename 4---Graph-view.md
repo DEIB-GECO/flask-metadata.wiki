@@ -10,8 +10,8 @@ The reset button
 <a href="reset">
 <img src="images/reset.png" align="center" height="50" width="50">
 </a>
-
-allows the user to re-base the graph by moving it to the center of the page and visualize all the nodes inside the visible space.
+![reset](images/reset.png "reset")
+allows the user to re-base the graph, by moving it to the center of the page, and visualize all the nodes inside the visible space.
 
 In some cases, the Item is connected to Replicates, belonging to different Biosamples.
 ![graph2](images/graph2.png "graph2")
