@@ -22,7 +22,7 @@ Note that for performance and readability reasons only up to 1000 items at most 
 For each item, when available, we provide the following fields:
 - Graph: clickable link to visualize a Neo4J graph-based representation of the item's information, described in the page [Graph view](4---Graph-view)
 ![one_line_graph](images/one_line_graph.png "one_line_graph")
-- Extra: clickable link to visualize the complete list of metadata attribute-value pairs available for the items, retrieved from the source or calculated by our system
+- Extra: clickable link to visualize the complete list of metadata attribute-value pairs available for the item, retrieved from the source or calculated by our system
 ![one_line_pairs](images/one_line_pairs.png "one_line_pairs")
 Note that on the top right corner the user can access a search functionality which operates both on attributes and values
 - Source ID: the identifier used in the origin data source to uniquely reference the data item
