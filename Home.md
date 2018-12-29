@@ -7,7 +7,7 @@ The search server interface is composed by several modules, described in the fol
 1. [Results table](3---Results-table)
 1. [Graph view](4---Graph-view)
 
-Items resulting from a search can be downloaded with the procedure described in the page [5 Download files](5---Download-files)
+Items resulting from a search can be downloaded with the procedure described in the page [Download files](5---Download-files)
 
 A number of interesting queries are described in the page [Example queries](6---Example-queries) and made available in the interface in the drop-down menu "Predefined queries".
 
