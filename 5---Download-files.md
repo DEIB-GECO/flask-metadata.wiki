@@ -14,11 +14,11 @@ In the RESULT ITEMS tab of the results table, a DOWNLOAD button is available in 
 <img src="images/download_function.png" align="center" height="200" width="380">
 </a>
 
-By clicking on the DOWNLOAD button in the window left bottom corner, the user can download a files.txt file that contains the URLs to download the files selected by the performed query. 
+By clicking on the DOWNLOAD button in the window left bottom corner, the user can download a files.txt file that contains the URLs to download the region data files selected by the performed query. 
 The URLs correspond to endpoints of our local system. For specific sources (e.g., Cistrome) these are not available yet; therefore, for those files we do not provide any link.
 
 Please be patient, since queries with many results can correspond to longer waiting download times.
 
 A bash command such as:
 `xargs -L 1 curl -J -O -L < files.txt`
-can then be used to download all the files on the user machine.
+can then be used to download all the region data files on the user machine.
