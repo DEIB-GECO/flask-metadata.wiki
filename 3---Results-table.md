@@ -46,8 +46,9 @@ number segments”, “gene expression quantification”)
 - Antibody: the antibody used in the experiment
 
 ### SOURCE COUNT
-As in the Dataset Count tab, results can be ordered by both columns.
-The result for the example query is below:
+This tab shows the number of items aggregated by source name.
+Results can be ordered by both Source name and Count number of available items.
+The result for the example query is shown below:
 
 <a href="source_count">
 <img src="images/source_count.png" align="center" height="250" width="500">
@@ -56,7 +57,7 @@ The result for the example query is below:
 ### DATASET COUNT
 This tab shows the number of items aggregated by dataset name.
 Results can be ordered by both Dataset name and Count number of available items.
-For the example query, 192 elements are available from CISTROME datasets, 123 from ENCODE, 90 from ROADMAP EPIGENOMICS, and 4 from the TADS datasets.
+For the example query, 192 items are available from CISTROME datasets, 123 from ENCODE datasets, 90 from ROADMAP EPIGENOMICS datasets, and 4 from the TADS datasets.
 
 <a href="dataset_count">
 <img src="images/dataset_count.png" align="center" height="420" width="470">
