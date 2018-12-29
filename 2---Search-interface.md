@@ -8,11 +8,15 @@ Note that queries are disjunctive over the possible values on a single attribute
 
 ![conjunctive_disjunctive](images/conjunctive_disjunctive.png "conjunctive_disjunctive"). In the following example, the user is choosing all items that have Data type of either "copy number segment" **or** "exon quantification", **and** that have Assembly "grch38" **and** of Gender "male".
 
-- Selected query field (to show in a single point which values have been selected)
+As a consequence of the selection, the field **Selected query** is compiled, to show in a single point which values have been selected. In our example this is the composed query:
 
 ![selected_query](images/selected_query.png "selected_query")
 
-- functionality: Example queries (predefined) --> be patient. Results take some seconds ...
+At the top of the interface there is a **General settings** section, which contains:
+* the Synonym functionality: when enabled, this allows to enrich all attributes' drop-down lists with a number of synonyms of the originally available values, to provide a semantically enriched search; this option also impacts the query results shown in the tables
+* Predefined queries drop-down
+
+ --> be patient. Results take some seconds ...
 
 ![search_board_predefined](images/search_board_predefined.png "search_board_predefined")
 
@@ -22,10 +26,7 @@ Note that queries are disjunctive over the possible values on a single attribute
 <img src="images/search_board_predefined_3.png" align="center" height="200" width="100">
 </a>
 
-- functionality: Synonym (upper right corner) --> the synonyms is controlling both the available values in the attributes drop-downs and also impacts the query results shown in the tables...
+
 
 ![enable_synonym](images/enable_synonym.png "enable_synonym")
-
-Example of query with and without synonyms, compare counts. and different sources involved
-
-
+Note that when we input this query: `{ "cell": [ "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`, we find the same results as if we just input `{ "cell": [ "imr-90"] }` with the Synonym option enabled. This shows the benefit of the enrichment procedure which uses alternative spellings, wordings, terms to express the same concept.
