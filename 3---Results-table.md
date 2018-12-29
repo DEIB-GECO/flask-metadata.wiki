@@ -17,7 +17,7 @@ The blue top bar allows the user to select three possible tabs:
 * SOURCE COUNT: number of items aggregated by origin data source
 * DATASET COUNT: number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/))
 
-### Result Items
+### RESULT ITEMS
 Note that for performance and readability reasons only up to 1000 items are shown at time in the table. 
 For each item, when available, we provide the following fields:
 - Graph: clickable link to visualize a Neo4J graph-based representation of the item's information, described in the page [Graph view](4---Graph-view)
@@ -47,19 +47,19 @@ number segments”, “gene expression quantification”)
 - Target: the target gene or protein of an epigenomic experiment
 - Antibody: the antibody used in the experiment
 
-### Dataset Count
+### SOURCE COUNT
+As in the Dataset Count tab, results can be ordered by both columns.
+The result for the example query is below:
+
+<a href="source_count">
+<img src="images/source_count.png" align="center" height="250" width="500">
+</a>
+
+### DATASET COUNT
 This tab shows the number of items aggregated by dataset name.
 Results can be ordered by both Dataset name and Count number of available items.
 For the example query, 192 elements are available from CISTROME datasets, 123 from ENCODE, 90 from ROADMAP EPIGENOMICS, and 4 from the TADS datasets.
 
 <a href="dataset_count">
 <img src="images/dataset_count.png" align="center" height="420" width="470">
-</a>
-
-### Source Count
-As in the Dataset Count tab, results can be ordered by both columns.
-The result for the example query is below:
-
-<a href="source_count">
-<img src="images/source_count.png" align="center" height="250" width="500">
 </a>
