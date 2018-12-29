@@ -1,3 +1,5 @@
+For each item 
+- describe the graph 
 ![graph0](images/graph0.png "graph0")
 
 ![graph1](images/graph1.png "graph1")
@@ -11,7 +13,6 @@
 
 
 
-- describe the graph 
 - screenshot 1: simple 1 item for each direction
 - hovering on nodes/relationships to show the label (in the upper part)
 - functionality: Vocabulary
