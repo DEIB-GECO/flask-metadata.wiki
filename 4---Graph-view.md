@@ -4,7 +4,7 @@
 
 ![graph2](images/graph2.png "graph2")
 
-![graph2-syn](images/graph2.png "graph2-syn")
+![graph2-syn](images/graph2-syn.png "graph2-syn")
 
 ![graph3](images/graph3.png "graph3")
 
