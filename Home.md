@@ -9,6 +9,8 @@ The search server interface is composed by several modules, described in the fol
 
 Items resulting from a search can be downloaded with the procedure described in the page [5 Download files](5---Download-files)
 
+A number of interesting queries are described in the page [Example queries](5---Example queries) and made available in the interface in the drop-down menu "Predefined queries".
+
 
 ### Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari |
