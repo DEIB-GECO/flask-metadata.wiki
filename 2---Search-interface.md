@@ -6,9 +6,9 @@ The user can compose desired queries by combining values from all the drop-down 
 
 Note that queries are disjunctive over the possible values on a single attribute and they are conjunctive over different attributes.
 
-![conjunctive_disjunctive](images/conjunctive_disjunctive.png "conjunctive_disjunctive")
+In the following example, the user is choosing all items that have Data type of either "copy number segment" **or** "exon quantification", **and** that have Assembly "grch38" **and** Gender "male".
 
-In the following example, the user is choosing all items that have Data type of either "copy number segment" **or** "exon quantification", **and** that have Assembly "grch38" **and** of Gender "male".
+![conjunctive_disjunctive](images/conjunctive_disjunctive.png "conjunctive_disjunctive")
 
 As a consequence of the selection, the field **Selected query** is compiled, to show in a single point which values have been selected. In our example this is the composed query:
 
