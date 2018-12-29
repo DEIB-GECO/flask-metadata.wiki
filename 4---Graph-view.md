@@ -23,9 +23,11 @@ If the user wishes to visualize information about controlled terms (from biomedi
 Note that the Donor property "ethnicity" has been enriched with information coming from a Vocabulary term, which has many **Synonyms**, comes from an **Ontology**, and is related to an equivalent concept in another ontology (**XRef**). Also the property "species" is enriched by additional information, and the Biosample "cell" as well.
 The user can hover on the nodes to find out which specific controlled terms have been added.
 
-Replicates may be many for each Biosample, like in the case below:
+Replicates may be many for each Biosample, as it can be observed in the case below:
 ![graph1](images/graph1.png "graph1")
 
+Items can be derived by multiple Donors, like in the case below:
+![graph4](images/graph1.png "graph4")
 
 
 
@@ -35,11 +37,3 @@ Replicates may be many for each Biosample, like in the case below:
 
 
 
-- screenshot 1: simple 1 item for each direction
-- hovering on nodes/relationships to show the label (in the upper part)
-- functionality: Vocabulary
-- screenshot 2: with  some vocabulary and synonyms
-
-- interesting cases for data exploration
-- screenshot: single donor, single bs, two replicates
-- screenshot: two donor, two bs, two replicates
