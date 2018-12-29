@@ -33,14 +33,12 @@ Note that on the top right corner of the metadata attribute-value pairs view the
 ![one_line_source](images/one_line_source.png "one_line_source")
 - Local URI: clickable link to download the region data file corresponding to the item from our system, when available (otherwise we indicate it is not available with N/A)
 ![one_line_local](images/one_line_local.png "one_line_local")
-- Dataset: the name of the dataset containing the item in our system, useful to aggregate homogeneous items with common properties
-- Data Type: description of the specific kind of genomic data
-contained in the items of such dataset (e.g., “peaks”, “copy
+- Dataset: the name of the dataset containing the region data file corresponding to the item in our system, useful to aggregate homogeneous items with common properties
+- Data Type: description of the specific kind of genomic data contained in the items of a dataset (e.g., “peaks”, “copy
 number segments”, “gene expression quantification”)
-- File Format: the item data file format (e.g., “bed”,
-“narrowPeak”, “broadPeak”)
-- Assembly: reference genome alignment of the item
-- Is Annotation: boolean value to denote an item containing experimental data (i.e., Is Annotation = false) or an item containing annotation information (i.e., Is Annotation = true)
+- File Format: the item data file format (e.g., “bed”, “narrowPeak”, “broadPeak”)
+- Assembly: reference genome alignment of the item's regions
+- Is Annotation: Boolean value to denote an item containing annotation information (i.e., Is Annotation = true), or an item containing experimental data (i.e., Is Annotation = false) 
 - Technique: the assay used to perform the experiment from which the item is derived (e.g., “Chip-seq”, “Dnase-seq”,
 “RRBS”)
 - Feature: the specific genomic aspect described by the experiment (e.g., “Copy Number Variation”, “Histone Modification”, “Transcription Factor”)
