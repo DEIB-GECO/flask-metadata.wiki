@@ -25,13 +25,13 @@ For each item, when available, we provide the following fields:
 - Extra: clickable link to visualize the complete list of metadata attribute-value pairs available for the item, retrieved from the source or calculated by our system
 ![one_line_pairs](images/one_line_pairs.png "one_line_pairs")
 Note that on the top right corner of the metadata attribute-value pairs view the user can access a search functionality, which operates both on attributes and values
-- Source ID: the identifier used in the origin data source to uniquely reference the data item
+- Source ID: the identifier used in the origin data source to uniquely reference the item data 
 - Content type: characterization of the content represented in the region data file corresponding to the listed item
-- Platform: platform used for production of raw data files from which the processed item is derived
-- Pipeline: analysis steps used for the production of the processed items and the files from which it is derived
-- Source URI: clickable link to download files from the origin source (or to access the origin web page, when a link is not available)
+- Platform: platform used for production of raw data files from which the processed data item is derived
+- Pipeline: analysis steps used for the production of the processed data item and the file from which it is derived
+- Source URI: clickable link to download the item data file from the origin source (or to access the origin Web page, when a link is not available)
 ![one_line_source](images/one_line_source.png "one_line_source")
-- Local URI: clickable link to download the region data file corresponding to the selected item from our system, when available (otherwise we indicate it is not available with N/A)
+- Local URI: clickable link to download the region data file corresponding to the item from our system, when available (otherwise we indicate it is not available with N/A)
 ![one_line_local](images/one_line_local.png "one_line_local")
 - Dataset: the name of the dataset containing the item in our system, useful to aggregate homogeneous items with common properties
 - Data Type: description of the specific kind of genomic data
