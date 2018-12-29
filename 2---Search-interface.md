@@ -24,4 +24,4 @@ Note that when we input a query, e.g., `{ "disease": [ "prostate adenocarcinoma"
 
 Note that when we input the query: `{ "cell": [ "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`, we find the same results as if we just input `{ "cell": [ "imr-90"] }` with the Synonym option enabled. This shows the benefit of the enrichment procedure, which uses alternative spellings, wordings, terms to express the same concept.
 
-For more details on the results please refer to [Results Table](3---Results-Table) 
+For more details on the results please refer to [Results table](3---Results-Table) 
