@@ -1,6 +1,6 @@
 For each item we provide the visualization of its information in a graph-based form.
 ![graph0](images/graph0.png "graph0")
-The Item is a node which is related to other nodes, containing its information about the Biosample, the Donor, the Experiment Type, the Dataset where it is stored, the experimental Case, and the Project.
+The Item is a node that is related to other nodes, containing its information about the Biosample, the Donor, the Experiment Type, the Dataset where it is stored, the experimental Case, and the Project.
 By hovering on nodes the used can read the specific properties which appear in the upper part of the window. For example in the figure below, the user was hovering on the Donor node.
 ![graph3](images/graph3.png "graph3")
 
