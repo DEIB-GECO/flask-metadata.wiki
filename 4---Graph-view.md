@@ -1,17 +1,17 @@
 For each item we provide the visualization of its information in a graph-based form.
 ![graph0](images/graph0.png "graph0")
 The Item is a node that is related to other nodes, containing its information about the Biosample, the Donor, the Experiment Type, the Dataset where it is stored, the experimental Case, and the Project.
-By hovering on nodes the used can read the specific properties which appear in the upper part of the window. For example in the figure below, the user was hovering on the Donor node.
+By hovering over nodes, the user can read the node's specific properties, which appear in the upper part of the window. For example, in the figure below the user was hovering over the Donor node.
 ![graph3](images/graph3.png "graph3")
 
-Nodes are mobile and can be moved by the user with drag-and-drop, in case information is not readable in a complete way.
+Nodes are mobile and can be moved by the user with drag-and-drop, in case information is not completely readable.
 
 The reset button 
 <a href="reset">
 <img src="images/reset.png" align="center" height="50" width="50">
 </a>
 
-allows to re-base the graph by moving it to the center of the page and visualize all the nodes inside the visible space.
+allows the user to re-base the graph by moving it to the center of the page and visualize all the nodes inside the visible space.
 
 In some cases, the Item is connected to Replicates, belonging to different Biosamples.
 ![graph2](images/graph2.png "graph2")
