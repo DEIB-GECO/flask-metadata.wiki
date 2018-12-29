@@ -1,4 +1,4 @@
-Each time the choice for attribute values is changed in the search interface (i.e., either a value is added or removed, in any of the available dropdowns) the results table is updated.
+Each time the choice for attribute values is changed in the search interface (i.e., either a value is added or removed in any of the available dropdowns) the results table is updated.
 
 As an example, when the following query is input:
 
