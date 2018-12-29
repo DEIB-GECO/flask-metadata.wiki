@@ -17,7 +17,7 @@ As a consequence of the selection, the field **Selected query** is compiled, to 
 At the top of the interface there is a **General settings** section
 ![general_settings](images/general_settings.png "general_settings")
 This contains:
-* the Synonym functionality: when enabled, this allows to enrich all attributes' drop-down lists with a number of synonyms of the originally available values, to provide a semantically enriched search; this option also impacts the query results shown in the tables
+* The Synonym functionality: when enabled, this allows to enrich all attributes' drop-down lists with a number of synonyms of the originally available values, to provide a semantically enriched search; this option also impacts the query results shown in the tables
 * Predefined queries drop-down: it contains a number of interesting queries which demonstrate the usefulness of our interface. 
 
 Note that when we input the query: `{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`, the resulting found items are visualized in the result table at the bottom of the page. In this particular case, items from three different sources are retrieved (GDC 4778 items, ENCODE 41 items, CISTROME 2 items). 
