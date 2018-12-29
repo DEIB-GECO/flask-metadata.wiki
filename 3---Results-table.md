@@ -18,7 +18,7 @@ The blue top bar allows the user to select three possible tabs:
 * DATASET COUNT: number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/))
 
 ### RESULT ITEMS
-Note that for performance and readability reasons only up to 1000 items are shown at time in the table. 
+Note that for performance and readability reasons only up to 1000 items at most are shown at time in the table. 
 For each item, when available, we provide the following fields:
 - Graph: clickable link to visualize a Neo4J graph-based representation of the item's information, described in the page [Graph view](4---Graph-view)
 ![one_line_graph](images/one_line_graph.png "one_line_graph")
