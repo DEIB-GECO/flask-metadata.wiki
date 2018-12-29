@@ -9,7 +9,10 @@ Alternatively, we provide a functionality to download multiple files together in
 ![download_button](images/download_button.png "download_button")
 
 In the Result Item tab of the results table, a download button is available in the right upper corner. When pressed, the following window is shown:
-![download_function](images/download_function.png "download_function")
+
+<a href="download_function">
+<img src="images/download_function.png" align="center" height="200" width="100">
+</a>
 
 By clicking on the Download button in the window left bottom corner, the user downloads a txt file which contains the URLs to download the files selected by the performed query. 
 The URLs correspond to endpoints of our local system. For specific sources (e.g., Cistrome) these are not available yet. therefore for those files we do not provide any link.
