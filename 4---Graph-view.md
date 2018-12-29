@@ -23,7 +23,7 @@ If the user wishes to visualize information about controlled terms (from biomedi
 ![graph2-syn](images/graph2-syn.png "graph2-syn")
 
 Note that the Donor property "ethnicity" has been enriched with information coming from a Vocabulary term, which has many **Synonyms**, comes from an **Ontology**, and is related to an equivalent concept in another ontology (**XRef**). Also the property "species" is enriched with additional information, and the Biosample "cell" as well.
-The user can hover onver the nodes to find out which specific controlled terms have been added.
+The user can hover over the nodes to find out which specific controlled terms have been added.
 
 Replicates may be many for each Biosample, as it can be observed in the case below:
 ![graph1](images/graph1.png "graph1")
