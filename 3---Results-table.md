@@ -31,7 +31,7 @@ Note that on the top right corner the user can access a search functionality whi
 - Pipeline: analysis steps used for the production of the processed items and the files from which it is derived
 - Source URI: clickable link to download files from the origin source (or to access the origin web page, when a link is not available)
 ![one_line_source](images/one_line_source.png "one_line_source")
-- Local URI: clickable link to download the region data file corresponding to the selected item from our system, when available
+- Local URI: clickable link to download the region data file corresponding to the selected item from our system, when available (otherwise we indicate it is not available with N/A)
 ![one_line_local](images/one_line_local.png "one_line_local")
 - Dataset: the name of the dataset containing the item in our system, useful to aggregate homogeneous items with common properties
 - Data Type: description of the specific kind of genomic data
