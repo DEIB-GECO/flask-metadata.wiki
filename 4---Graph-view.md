@@ -1,12 +1,12 @@
-![graph0](images/search_interface.png "graph0")
+![graph0](images/graph0.png "graph0")
 
-![graph1](images/search_interface.png "graph1")
+![graph1](images/graph1.png "graph1")
 
-![graph2](images/search_interface.png "graph2")
+![graph2](images/graph2.png "graph2")
 
-![graph2-syn](images/search_interface.png "graph2-syn")
+![graph2-syn](images/graph2.png "graph2-syn")
 
-![graph3](images/search_interface.png "graph3")
+![graph3](images/graph3.png "graph3")
 
 
 
