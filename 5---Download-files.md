@@ -1,6 +1,6 @@
 Region data files can be downloaded individually from the interface by using: 
 
-* Source URI: clickable link to download files from the origin source (or to access the origin web page, when a link is not available)
+* Source URI: clickable link to download the region data file corresponding to the selected item from the origin source (or to access the origin Web page, when a link is not available)
 ![one_line_source](images/one_line_source.png "one_line_source")
 * Local URI: clickable link to download the region data file corresponding to the selected item from our system, when available 
 ![one_line_local](images/one_line_local.png "one_line_local")
