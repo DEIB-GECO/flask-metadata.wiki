@@ -24,7 +24,7 @@ For each item, when available, we provide the following fields:
 ![one_line_graph](images/one_line_graph.png "one_line_graph")
 - Extra: clickable link to visualize the complete list of metadata attribute-value pairs available for the item, retrieved from the source or calculated by our system
 ![one_line_pairs](images/one_line_pairs.png "one_line_pairs")
-Note that on the top right corner the user can access a search functionality which operates both on attributes and values
+Note that on the top right corner of the metadata attribute-value pairs view the user can access a search functionality, which operates both on attributes and values
 - Source ID: the identifier used in the origin data source to uniquely reference the data item
 - Content type: characterization of the content represented in the region data file corresponding to the listed item
 - Platform: platform used for production of raw data files from which the processed item is derived
