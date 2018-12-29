@@ -1,14 +1,12 @@
-
-
-- explain that for each entity (row) there are possible attributes from which to chose (columns)
-
+The search interface is structured as a table in which rows represent general characteristics or properties of genomic region data files (i.e., the Project under which the file was produced, the Experiment type that was used to perform the sequencing, the Dataset in which files are stored, etc.)
+For each of these, there are multiple attributes, which make available several values from selection, through their drop-down lists.
+The user can compose desired queries by combining values from all the drop-down menus.
 
 ![search_interface](images/search_interface.png "search_interface")
 
-- queries are disjunctive over the possible values on a single attribute
-- queries are conjunctive over different attributes
+Note that queries are disjunctive over the possible values on a single attribute and they are conjunctive over different attributes.
 
-![conjunctive_disjunctive](images/conjunctive_disjunctive.png "conjunctive_disjunctive")
+![conjunctive_disjunctive](images/conjunctive_disjunctive.png "conjunctive_disjunctive"). In the following example, the user is choosing all items that 
 
 - Selected query field (to show in a single point which values have been selected)
 
