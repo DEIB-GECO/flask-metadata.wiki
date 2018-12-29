@@ -12,21 +12,14 @@ As a consequence of the selection, the field **Selected query** is compiled, to 
 
 ![selected_query](images/selected_query.png "selected_query")
 
-At the top of the interface there is a **General settings** section, which contains:
+At the top of the interface there is a **General settings** section
+![general_settings](images/general_settings.png "general_settings")
+This contains:
 * the Synonym functionality: when enabled, this allows to enrich all attributes' drop-down lists with a number of synonyms of the originally available values, to provide a semantically enriched search; this option also impacts the query results shown in the tables
-* Predefined queries drop-down
+* Predefined queries drop-down: it contains a number of interesting queries which demonstrate the usefulness of our interface. 
 
- --> be patient. Results take some seconds ...
+Note that when we input the query: `{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`, the resulting found items are visualized in the result table at the bottom of the page. In this particular case, items from three different sources are retrieved (GDC 4778 items, ENCODE 41 items, CISTROME 2 items). 
 
-![search_board_predefined](images/search_board_predefined.png "search_board_predefined")
+Note that when we input the query: `{ "cell": [ "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`, we find the same results as if we just input `{ "cell": [ "imr-90"] }` with the Synonym option enabled. This shows the benefit of the enrichment procedure which uses alternative spellings, wordings, terms to express the same concept.
 
-![search_board_predefined_2](images/search_board_predefined_2.png "search_board_predefined_2")
-
-<a href="search_board_predefined_3">
-<img src="images/search_board_predefined_3.png" align="center" height="200" width="100">
-</a>
-
-
-
-![enable_synonym](images/enable_synonym.png "enable_synonym")
-Note that when we input this query: `{ "cell": [ "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`, we find the same results as if we just input `{ "cell": [ "imr-90"] }` with the Synonym option enabled. This shows the benefit of the enrichment procedure which uses alternative spellings, wordings, terms to express the same concept.
+For more details on the results please refer to [Results Table](3---Results-Table) 
