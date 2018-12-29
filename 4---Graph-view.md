@@ -18,12 +18,12 @@ In some cases, the Item is connected to Replicates, belonging to different Biosa
 ![graph2](images/graph2.png "graph2")
 
 
-If the user wishes to visualize information about controlled terms (from biomedical ontologies) that are associated with properties contained in the nodes, the Vocabulary option (upper right corner of the page) can be enabled. In the specific example we are analyzing, the result is the following:
+If the user wishes to visualize information about controlled terms (from biomedical ontologies) that are associated with properties of the nodes, the Vocabulary option (upper right corner of the page) can be enabled. In the specific example we are analyzing, the result is the following:
 
 ![graph2-syn](images/graph2-syn.png "graph2-syn")
 
-Note that the Donor property "ethnicity" has been enriched with information coming from a Vocabulary term, which has many **Synonyms**, comes from an **Ontology**, and is related to an equivalent concept in another ontology (**XRef**). Also the property "species" is enriched by additional information, and the Biosample "cell" as well.
-The user can hover on the nodes to find out which specific controlled terms have been added.
+Note that the Donor property "ethnicity" has been enriched with information coming from a Vocabulary term, which has many **Synonyms**, comes from an **Ontology**, and is related to an equivalent concept in another ontology (**XRef**). Also the property "species" is enriched with additional information, and the Biosample "cell" as well.
+The user can hover onver the nodes to find out which specific controlled terms have been added.
 
 Replicates may be many for each Biosample, as it can be observed in the case below:
 ![graph1](images/graph1.png "graph1")
