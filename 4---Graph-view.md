@@ -1,10 +1,13 @@
 For each item we provide the visualization of its information in a graph-based form.
 ![graph0](images/graph0.png "graph0")
 The Item is a node that is related to other nodes, containing its information about the Biosample, the Donor, the Experiment Type, the Dataset where it is stored, the experimental Case, and the Project.
+
+
 By hovering over nodes, the user can read the node's specific properties, which appear in the upper part of the window. For example, in the figure below the user was hovering over the Donor node.
 ![graph3](images/graph3.png "graph3")
 
 Nodes are mobile and can be moved by the user with drag-and-drop, in case information is not completely readable.
+
 
 The reset button 
 <a href="reset">
@@ -12,10 +15,12 @@ The reset button
 </a>
 allows the user to re-base the graph, by moving it to the center of the page, and visualize all the nodes inside the visible space.
 
+
 In some cases, the Item is connected to Replicates, belonging to different Biosamples.
 ![graph2](images/graph2.png "graph2")
 
-If the user wishes to visualize information about controlled terms (from biomedical ontologies) which are associated to properties contained in the nodes, the Vocabulary option (upper right corner of the page) can be enabled. In the specific example we are analyzing, the result is the following:
+
+If the user wishes to visualize information about controlled terms (from biomedical ontologies) that are associated with properties contained in the nodes, the Vocabulary option (upper right corner of the page) can be enabled. In the specific example we are analyzing, the result is the following:
 
 ![graph2-syn](images/graph2-syn.png "graph2-syn")
 
@@ -27,12 +32,3 @@ Replicates may be many for each Biosample, as it can be observed in the case bel
 
 Items can be derived by multiple Donors, like in the case below:
 ![graph4](images/graph4.png "graph4")
-
-
-
-
-
-
-
-
-
