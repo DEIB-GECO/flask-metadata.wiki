@@ -27,7 +27,7 @@ Replicates may be many for each Biosample, as it can be observed in the case bel
 ![graph1](images/graph1.png "graph1")
 
 Items can be derived by multiple Donors, like in the case below:
-![graph4](images/graph1.png "graph4")
+![graph4](images/graph4.png "graph4")
 
 
 
