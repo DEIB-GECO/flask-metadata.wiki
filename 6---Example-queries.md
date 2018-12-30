@@ -38,7 +38,7 @@ By performing the query:
 
 `{ "content_type": [ "exon", "exon quantifications" ] }`
 
-the obtained results are 168 exon quantification items from ENCODE, 2 exon annotation items from GENCODE, and 2 exon annotation items from REFSEQ.
+the obtained results are 168 exon quantification items from ENCODE, 6 exon annotation items from GENCODE, and 2 exon annotation items from REFSEQ.
 <img src="images/exon.png" width="500">
 
 
