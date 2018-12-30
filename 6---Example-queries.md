@@ -53,7 +53,7 @@ The result are 8 items from ENCODE and a big number of items (478 + 960) from th
 
 
 ### Example 5 (i.e., searching for replicates)
-Let us suppose the user is interested in finding items that correspond are combined from four different replicates.
+Let us suppose we are interested in finding items that are four different replicates of the same biological sample.
 
 By performing the query:
 
@@ -62,4 +62,4 @@ By performing the query:
 it is possible to find items such as the following:
 <img src="images/example5_replicate.png" width="500">
 
-The item ENCFF463ELL is derived by one single biological replicate (from one biosample) which has been replicated in 4 technical replicates. By hovering on the Replicate nodes it is possible to see the information of each single replicate.
+The item ENCFF463ELL is derived by one single biological replicate (from one biosample) that has been replicated in 4 technical replicates. By hovering on the Replicate nodes, it is possible to see the information of each single replicate.
