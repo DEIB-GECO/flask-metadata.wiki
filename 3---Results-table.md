@@ -63,4 +63,4 @@ The result for the example query is shown below:
 <img src="images/dataset_count.png" align="center" height="420" width="470">
 </a>
 
-![dataset_count](images/dataset_count.png "dataset_count")
+![dataset_count_prova](images/dataset_count_prova.png "dataset_count_prova")
