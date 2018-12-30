@@ -16,7 +16,7 @@ instead of  "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], but enabling 
 Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge graph therefore it is sufficient to specify one of the two to retrieve items related to both.
 
 
-###Example 2 (i.e., disease field is standardized)
+### Example 2 (i.e., disease field is standardized)
 Let us suppose we are interested in data regarding tissue affected by prostate adenocarcinoma.
 In particular we need data aligned with grch38 reference genome.
 
@@ -41,10 +41,10 @@ By performing the query: `{ "content_type": [ "exon", "exon quantifications" ] }
 2 exon annotation items from GENCODE and 2 exon annotation items from REFSEQ.
 
 ### Example 4 (i.e., towards big data)
-
-
-{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }
-ENCODE	8
+Let us suppose the user is interested in analyzing copy number variation and rna binding protein data, in the specific context of adrenal gland tissues.
+The query to be performed is:
+`{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }`.
+This results is 8 items from ENCODE and 
 GDC	960
 TCGA	478
 
