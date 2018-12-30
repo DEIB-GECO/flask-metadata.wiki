@@ -62,3 +62,5 @@ The result for the example query is shown below:
 ![dataset_count](images/dataset_count.png "dataset_count")
 
 ![dataset_count_prova](images/dataset_count_prova.png "dataset_count_prova")
+
+![dataset_count_prova2](images/dataset_count_prova2.png "dataset_count_prova2")
