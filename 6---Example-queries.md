@@ -1,4 +1,4 @@
-### Example 2 (i.e., standardized disease field content from multiple sources)
+### Example 1 (i.e., standardized disease field content from multiple sources)
 Let us suppose we are interested in data regarding prostate adenocarcinoma disorder.
 In particular we need data aligned to reference genome GRCh38.
 
@@ -11,7 +11,7 @@ we retrieve 2 items from CISTROME, stored in 1 dataset, 41 items from ENCONDE, s
 
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
-### Example 4 (i.e., towards big data)
+### Example 2 (i.e., towards big data)
 Let us suppose we are interested in analyzing copy number variation and RNA binding protein data, in the specific context of adrenal gland tissue.
 
 The query to be performed is:
@@ -20,7 +20,7 @@ The query to be performed is:
 
 The result are 8 items from ENCODE and a big number of items (478 + 960) from the TCGA and GDC (which includes TCGA in GRCh38 assembly).
 
-### Example 1 (i.e., synonym enriched search)
+### Example 3 (i.e., synonym enriched search)
 Let us suppose we are interested in retrieving data from a ChIP-seq experiment performed on the cell line GM12878; data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
 
 If we perform the following query:
@@ -30,14 +30,13 @@ If we perform the following query:
 we retrieve 8 items from ENCODE, stored in the dataset HG19_ENCODE_BROAD_2018_12, and 11 items from Roadmap Epigenomics, stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
 <img src="images/gm12878.png" width="500">
 
-
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
 Note that equivalent results are achieved if we select `"cell": [ "gm12878" ]` instead of `"cell": [ "gm12878", "gm12878 lymphoblastoid cells" ]`, but enabling the "Synonym" option in the "General settings" area at the top of the interface.
 
 Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge graph; therefore, it is sufficient to specify one of the two to retrieve items related to both.
 
-### Example 3 (i.e., experimental and annotation data)
+### Example 4 (i.e., experimental and annotation data)
 Let us suppose we are interested in both exon quantification data and annotations about exons.
 
 By performing the query: 
@@ -46,10 +45,6 @@ By performing the query:
 
 the obtained results are 168 exon quantification items from ENCODE, 6 exon annotation items from GENCODE, and 2 exon annotation items from REFSEQ.
 <img src="images/exon.png" width="500">
-
-
-
-
 
 ### Example 5 (i.e., searching for replicates)
 Let us suppose we are interested in finding items that are four different replicates of the same biological sample.
