@@ -59,6 +59,6 @@ This tab shows the number of items aggregated by dataset name.
 Results can be ordered by Dataset name or Count number of available items.
 The result for the example query is shown below:
 
-<a href="source_count">
-<img src="images/source_count.png" align="center" height="250" width="500">
+<a href="dataset_count">
+<img src="images/dataset_count.png" align="center" height="250" width="500">
 </a>
