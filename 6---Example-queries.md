@@ -43,13 +43,13 @@ the obtained results are 168 exon quantification items from ENCODE, 6 exon annot
 
 
 ### Example 4 (i.e., towards big data)
-Let us suppose we are interested in analyzing copy number variation and RNA binding protein data, in the specific context of adrenal gland tissues.
+Let us suppose we are interested in analyzing copy number variation and RNA binding protein data, in the specific context of adrenal gland tissue.
 
 The query to be performed is:
 
 `{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }`.
 
-The result are 8 items from ENCODE and a big number of items (960 + 478) from the TCGA and GDC (which includes TCGA in GRCh38 assembly).
+The result are 8 items from ENCODE and a big number of items (478 + 960) from the TCGA and GDC (which includes TCGA in GRCh38 assembly).
 
 
 ### Example 5 (i.e., searching for replicates)
