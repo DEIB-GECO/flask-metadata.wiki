@@ -6,10 +6,11 @@ If we perform the following query:
 
 `{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`
 
-we retrieve 2 items from CISTROME, 41 items from ENCODE,  and 4778 items from GDC (TCGA project) as it can be observed in the "SOURCE COUNT" tab. 
+we retrieve 2 items from CISTROME, 41 items from ENCODE,  and 4778 items from GDC (TCGA program) as it can be observed in the "SOURCE COUNT" tab. 
 <img src="images/prostate_adenocarcinoma.png" width="500">
 
-The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME, two different datasets from ENCODE, and 7 different datasets from GDC.
+The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME, two different datasets from ENCODE, and 7 different datasets from GDC (TCGA program).
+
 <img src="images/prostate_adenocarcinoma_ds.png" width="500">
 
 Items can be easily browsed from the "RESULT ITEMS" tab. 
