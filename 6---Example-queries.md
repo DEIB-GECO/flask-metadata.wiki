@@ -31,15 +31,16 @@ we retrieve 2 items from CISTROME, stored in 1 dataset, 41 items from ENCONDE, s
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
 
-### Example 3 (i.e., experimental data with annotation data)
-Let us suppose the user is interested in joining exon quantification data with annotations about exons.
+### Example 3 (i.e., experimental and annotation data)
+Let us suppose the user is interested in both exon quantification data and annotations about exons.
 
-By performing the query: `{ "content_type": [ "exon", "exon quantifications" ] }`, the obtained results are:
+By performing the query: 
 
+`{ "content_type": [ "exon", "exon quantifications" ] }`
+
+the obtained results are 168 exon quantification items from ENCODE, 2 exon annotation items from GENCODE, and 2 exon annotation items from REFSEQ.
 <img src="images/exon.png" width="500">
 
-168 exon quantification items from ENCODE,
-2 exon annotation items from GENCODE and 2 exon annotation items from REFSEQ.
 
 ### Example 4 (i.e., towards big data)
 Let us suppose the user is interested in analyzing copy number variation and rna binding protein data, in the specific context of adrenal gland tissues.
