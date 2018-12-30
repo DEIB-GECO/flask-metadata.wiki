@@ -1,4 +1,4 @@
-### Example 1 (i.e., standardized disease field content from multiple sources)
+### Example 1 (i.e., disease field content from multiple sources)
 Let us suppose we are interested in data regarding prostate adenocarcinoma disorder.
 In particular we need data aligned to reference genome GRCh38.
 
