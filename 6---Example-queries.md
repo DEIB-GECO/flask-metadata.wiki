@@ -62,4 +62,4 @@ By performing the query:
 it is possible to find items such as the following:
 <img src="images/example5_replicate.png" width="500">
 
-The item ENCFF463ELL is derived by one single biological replicate (from one biosample) that has been replicated in 4 technical replicates. By hovering on the Replicate nodes, it is possible to see the information of each single replicate.
+For example, the item ENCFF463ELL is derived by one single biological replicate (from one biosample) that has been replicated in 4 technical replicates. By hovering on the Replicate nodes, it is possible to see the information of each single replicate.
