@@ -32,7 +32,7 @@ Items can be easily browsed from the "RESULT ITEMS" tab.
 
 
 ### Example 3 (i.e., experimental and annotation data)
-Let us suppose the user is interested in both exon quantification data and annotations about exons.
+Let us suppose we are interested in both exon quantification data and annotations about exons.
 
 By performing the query: 
 
