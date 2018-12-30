@@ -43,18 +43,23 @@ the obtained results are 168 exon quantification items from ENCODE, 6 exon annot
 
 
 ### Example 4 (i.e., towards big data)
-Let us suppose the user is interested in analyzing copy number variation and rna binding protein data, in the specific context of adrenal gland tissues.
+Let us suppose we are interested in analyzing copy number variation and RNA binding protein data, in the specific context of adrenal gland tissues.
+
 The query to be performed is:
+
 `{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }`.
-This results is 8 items from ENCODE and a big number of items (960 + 478) from the TCGA and GDC (which includes TCGA in GRCh38 assembly) programs.
+
+The result are 8 items from ENCODE and a big number of items (960 + 478) from the TCGA and GDC (which includes TCGA in GRCh38 assembly).
+
 
 ### Example 5 (i.e., searching for replicates)
 Let us suppose the user is interested in finding items that correspond are combined from four different replicates.
-By performing the query:
-`{ "tech_replicate_num": [ 4 ] }`
-it is possible to find items such as the following:
 
+By performing the query:
+
+`{ "tech_replicate_num": [ 4 ] }`
+
+it is possible to find items such as the following:
 <img src="images/example5_replicate.png" width="500">
 
 The item ENCFF463ELL is derived by one single biological replicate (from one biosample) which has been replicated in 4 technical replicates. By hovering on the Replicate nodes it is possible to see the information of each single replicate.
-
