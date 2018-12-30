@@ -1,7 +1,7 @@
 ### Example 1 (i.e., synonyms enrich our search)
-Let us suppose we are interested in retrieving data related to the cell line gm12878, on which a chip-seq experiment has been performed. Data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
+Let us suppose we are interested in retrieving data from a ChIP-seq experiment performed on the cell line GM12878. Data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
 
-If we perform the following query
+If we perform the following query:
 `{ "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], "assembly": [ "hg19" ], "format": [ "broadpeak" ], "technique": [ "chip-seq" ] }`
 we retrieve:
 
@@ -18,7 +18,7 @@ Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in o
 
 ### Example 2 (i.e., disease field is standardized)
 Let us suppose we are interested in data regarding tissue affected by prostate adenocarcinoma.
-In particular we need data aligned with grch38 reference genome.
+In particular we need data aligned with GRCh38 reference genome.
 
 If we perform the following query
 `{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`
@@ -30,7 +30,7 @@ we retrieve:
 41 items from Encode are stored in t2o different datasets,
 and 4778 items from GDC (TCGA project) are stored in 7 different datasets, as it can be observed in the "DATASET COUNT" tab. Items can be easily browsed from the "RESULT ITEMS" tab. 
 
-### Example 3 (experimental data with annotation data)
+### Example 3 (i.e., experimental data with annotation data)
 Let us suppose the user is interested in joining exon quantification data with annotations about exons.
 
 By performing the query: `{ "content_type": [ "exon", "exon quantifications" ] }`, the obtained results are:
