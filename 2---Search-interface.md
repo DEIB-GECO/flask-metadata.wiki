@@ -18,7 +18,7 @@ At the top of the interface there is a **General settings** section
 ![general_settings](images/general_settings.png "general_settings")
 This contains:
 * The Synonym functionality: when enabled, this allows to enrich all attributes' drop-down lists with a number of synonyms of the originally available values, to provide a semantically enriched search; this option also impacts the query results shown in the tables
-* Predefined queries drop-down: it contains a number of interesting queries that demonstrate the usefulness of our interface. 
+* Predefined queries drop-down: it contains a number of interesting queries that demonstrate the usefulness of our interface. As a special option, the user can also chose the "Clear fields" predefined query which allows to reset the pre-existing selected attribute values and restart with a new query.
 
 Note that when we input a query, e.g., `{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`, the resulting found items are visualized in the result table at the bottom of the page. In the example case, items from three different sources are retrieved (GDC, 4778 items; ENCODE, 41 items; CISTROME, 2 items). 
 

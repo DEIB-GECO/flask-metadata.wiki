@@ -59,4 +59,6 @@ This tab shows the number of items aggregated by dataset name.
 Results can be ordered by Dataset name or Count number of available items.
 The result for the example query is shown below:
 
-![dataset_count_prova](images/dataset_count_prova.png "dataset_count_prova")
+<a href="dataset_count">
+<img src="images/dataset_count.png" align="center" height="250" width="500">
+</a>
