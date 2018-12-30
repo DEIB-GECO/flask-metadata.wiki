@@ -1,17 +1,32 @@
 ### Example 1
+Let us suppose we are interested in retrieving data related to the cell line gm12878, on which a chip-seq experiment has been performed. Data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
+
 If we perform the following query
 `{ "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], "assembly": [ "hg19" ], "format": [ "broadpeak" ], "technique": [ "chip-seq" ] }`
 we retrieve:
 
 <img src="images/gm12878.png" width="500">
 
-8 items from the dataset HG19_ENCODE_BROAD_2018_12
-11 items from the dataset HG19_ROADMAP_EPIGENOMICS_BROAD
-which can be easily browsed from the "RESULT ITEMS" tab. 
+8 items from Encode are stored in the dataset HG19_ENCODE_BROAD_2018_12 and 11 items from Roadmap Epigenomics are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. Items can be easily browsed from the "RESULT ITEMS" tab. 
 
 Note that equivalent results are achieved if we select:
 "cell": [ "gm12878" ]
 instead of  "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], but enabling the "Synonym" option in the "General settings" area at the top of the interface.
 
 Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge graph therefore it is sufficient to specify one of the two to retrieve items related to both.
+
+
+###Example 2
+Let us suppose we are interested in data regarding tissue affected by prostate adenocarcinoma.
+In particular we need data aligned with grch38 reference genome.
+
+If we perform the following query
+`{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`
+we retrieve:
+
+<img src="images/prostate_adenocarcinoma.png" width="500">
+
+2 items from CISTROME are stored in 1 dataset,
+41 items from Encode are stored in t2o different datasets,
+and 4778 items from GDC (TCGA project) are stored in 7 different datasets, as it can be observed in the "DATASET COUNT" tab. Items can be easily browsed from the "RESULT ITEMS" tab. 
 
