@@ -2,7 +2,7 @@ Each time the choice for attribute values is changed in the search interface (i.
 
 As an example, when the following query is input:
 
-`{ "cell": [ "hmec", "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`
+`{ "cell": [ "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`
 
 the result is:
 
