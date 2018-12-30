@@ -2,7 +2,7 @@ Each time the choice for attribute values is changed in the search interface (i.
 
 As an example, when the following query is input:
 
-`{ "cell": [ "hmec", "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`
+`{ "cell": [ "imr-90", "imr90", "imr90 fetal lung fibroblast cell line", "imr90 fetal lung fibroblasts cell line" ] }`
 
 the result is:
 
@@ -62,5 +62,3 @@ The result for the example query is shown below:
 <a href="dataset_count">
 <img src="images/dataset_count.png" align="center" height="420" width="470">
 </a>
-
-![dataset_count](images/dataset_count.png "dataset_count")
