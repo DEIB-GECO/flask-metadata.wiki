@@ -62,3 +62,5 @@ The result for the example query is shown below:
 <a href="dataset_count">
 <img src="images/dataset_count.png" align="center" height="420" width="470">
 </a>
+
+![dataset_count](images/dataset_count.png "dataset_count")
