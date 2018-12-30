@@ -3,7 +3,7 @@ Let us suppose we are interested in retrieving data from a ChIP-seq experiment p
 
 If we perform the following query:
 
-`{ "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], "assembly": [ "hg19" ], "format": [ "broadpeak" ], "technique": [ "chip-seq" ] }`,
+`{ "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], "assembly": [ "hg19" ], "format": [ "broadpeak" ], "technique": [ "chip-seq" ] }`
 
 we retrieve 8 items from ENCODE, stored in the dataset HG19_ENCODE_BROAD_2018_12, and 11 items from Roadmap Epigenomics, stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
 
