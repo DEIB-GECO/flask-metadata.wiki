@@ -31,8 +31,13 @@ If we perform the following query:
 
 `{ "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], "assembly": [ "hg19" ], "format": [ "broadpeak" ], "technique": [ "chip-seq" ] }`
 
-we retrieve 8 items from ENCODE, stored in the dataset HG19_ENCODE_BROAD_2018_12, and 11 items from Roadmap Epigenomics, stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
+we retrieve 8 items from ENCODE and 11 items from Roadmap Epigenomics.
+
 <img src="images/gm12878.png" width="500">
+
+In particular, 8 are stored in the dataset HG19_ENCODE_BROAD_2018_12, and 11 are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
+
+<img src="images/gm12878_ds.png" width="500">
 
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
