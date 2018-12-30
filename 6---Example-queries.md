@@ -1,8 +1,10 @@
 ### Example 1 (i.e., synonym enriched search)
-Let us suppose we are interested in retrieving data from a ChIP-seq experiment performed on the cell line GM12878. Data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
+Let us suppose we are interested in retrieving data from a ChIP-seq experiment performed on the cell line GM12878; data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
 
 If we perform the following query:
+
 `{ "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], "assembly": [ "hg19" ], "format": [ "broadpeak" ], "technique": [ "chip-seq" ] }`,
+
 we retrieve 8 items from ENCODE, stored in the dataset HG19_ENCODE_BROAD_2018_12, and 11 items from Roadmap Epigenomics, stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
 
 <img src="images/gm12878.png" width="500">
