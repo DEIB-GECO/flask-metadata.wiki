@@ -9,6 +9,8 @@ If we perform the following query:
 we retrieve 2 items from CISTROME, stored in 1 dataset, 41 items from ENCONDE, stored in two different datasets, and 4778 items from GDC (TCGA project), stored in 7 different datasets, as it can be observed in the "DATASET COUNT" tab. 
 <img src="images/prostate_adenocarcinoma.png" width="500">
 
+<img src="images/prostate_adenocarcinoma_ds.png" width="500">
+
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
 ### Example 2 (i.e., towards big data)
