@@ -1,4 +1,4 @@
-### Example 1
+### Example 1 (i.e., synonyms enrich our search)
 Let us suppose we are interested in retrieving data related to the cell line gm12878, on which a chip-seq experiment has been performed. Data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
 
 If we perform the following query
@@ -16,7 +16,7 @@ instead of  "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], but enabling 
 Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge graph therefore it is sufficient to specify one of the two to retrieve items related to both.
 
 
-###Example 2
+###Example 2 (i.e., disease field is standardized)
 Let us suppose we are interested in data regarding tissue affected by prostate adenocarcinoma.
 In particular we need data aligned with grch38 reference genome.
 
@@ -29,4 +29,28 @@ we retrieve:
 2 items from CISTROME are stored in 1 dataset,
 41 items from Encode are stored in t2o different datasets,
 and 4778 items from GDC (TCGA project) are stored in 7 different datasets, as it can be observed in the "DATASET COUNT" tab. Items can be easily browsed from the "RESULT ITEMS" tab. 
+
+### Example 3 (experimental data with annotation data)
+Let us suppose the user is interested in joining exon quantification data with annotations about exons.
+
+By performing the query: `{ "content_type": [ "exon", "exon quantifications" ] }`, the obtained results are:
+
+<img src="images/exon.png" width="500">
+
+168 exon quantification items from ENCODE,
+2 exon annotation items from GENCODE and 2 exon annotation items from REFSEQ.
+
+### Example 4 (i.e., towards big data)
+
+
+{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }
+ENCODE	8
+GDC	960
+TCGA	478
+
+### Example 5 (i.e., searching for replicates)
+
+{ "bio_replicate_num": [ 2 ], "tech_replicate_num": [ 4 ] }
+
+<img src="images/example5_replicate.png" width="500">
 
