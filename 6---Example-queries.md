@@ -16,19 +16,20 @@ Note that equivalent results are achieved if we select `"cell": [ "gm12878" ]` i
 Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge graph; therefore, it is sufficient to specify one of the two to retrieve items related to both.
 
 
-### Example 2 (i.e., disease field is standardized)
-Let us suppose we are interested in data regarding tissue affected by prostate adenocarcinoma.
-In particular we need data aligned with GRCh38 reference genome.
+### Example 2 (i.e., standardized disease field content from multiple sources)
+Let us suppose we are interested in data regarding prostate adenocarcinoma tissue.
+In particular we need data aligned to reference genome GRCh38.
 
-If we perform the following query
+If we perform the following query:
+
 `{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`
-we retrieve:
 
+we retrieve 2 items from CISTROME, stored in 1 dataset, 41 items from ENCONDE, stored in two different datasets, and 4778 items from GDC (TCGA project), stored in 7 different datasets, as it can be observed in the "DATASET COUNT" tab. 
 <img src="images/prostate_adenocarcinoma.png" width="500">
 
-2 items from CISTROME are stored in 1 dataset,
-41 items from Encode are stored in t2o different datasets,
-and 4778 items from GDC (TCGA project) are stored in 7 different datasets, as it can be observed in the "DATASET COUNT" tab. Items can be easily browsed from the "RESULT ITEMS" tab. 
+
+Items can be easily browsed from the "RESULT ITEMS" tab. 
+
 
 ### Example 3 (i.e., experimental data with annotation data)
 Let us suppose the user is interested in joining exon quantification data with annotations about exons.
