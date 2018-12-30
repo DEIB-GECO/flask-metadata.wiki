@@ -44,12 +44,10 @@ By performing the query: `{ "content_type": [ "exon", "exon quantifications" ] }
 Let us suppose the user is interested in analyzing copy number variation and rna binding protein data, in the specific context of adrenal gland tissues.
 The query to be performed is:
 `{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }`.
-This results is 8 items from ENCODE and 
-GDC	960
-TCGA	478
+This results is 8 items from ENCODE and a big number of items (960 + 478) from the TCGA and GDC (which includes TCGA in GRCh38 assembly) programs.
 
 ### Example 5 (i.e., searching for replicates)
-
+Let us suppose the user is interested in 
 { "bio_replicate_num": [ 2 ], "tech_replicate_num": [ 4 ] }
 
 <img src="images/example5_replicate.png" width="500">
