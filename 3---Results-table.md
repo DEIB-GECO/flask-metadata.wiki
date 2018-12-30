@@ -60,5 +60,5 @@ Results can be ordered by Dataset name or Count number of available items.
 The result for the example query is shown below:
 
 <a href="dataset_count">
-<img src="images/dataset_count.png" align="center" height="420" width="470">
+<img src="images/dataset_count.png" class="inactiveLink" align="center" height="420" width="470">
 </a>
