@@ -4,7 +4,7 @@ The user can compose desired queries by combining values from all the drop-down 
 
 ![search_interface](images/search_interface.png "search_interface")
 
-Note that queries are disjunctive over the possible values on a single attribute and they are conjunctive over different attributes.
+Note that the interface allows to choose multiple values in one attribute drop-down list (these are considered as alternative). Values chosen over different attributes, instead, are considered as conditions that should coexist in the resulting items.
 
 In the following example, the user is choosing all items that have Data type of either "copy number segment" **or** "exon quantification", **and** that have Assembly "grch38" **and** Gender "male".
 

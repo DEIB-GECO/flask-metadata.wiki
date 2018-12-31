@@ -76,7 +76,7 @@ By performing the query:
 `{ "bio_replicate_num": [ 1 ], "tech_replicate_num": [ 4 ] }`
 
 it is possible to find items such as the following:
-<img src="images/replicates.png" width="750">
+<img src="images/replicates_4_1.png" width="750">
 
 For example, the item ENCFF507MGE is derived by one single biological replicate (from one biosample) that has been replicated in 4 technical replicates. By hovering on the Replicate nodes, it is possible to see the information of each single replicate.
 
