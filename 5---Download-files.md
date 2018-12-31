@@ -10,9 +10,8 @@ Alternatively, we provide a functionality to download multiple files together in
 
 In the RESULT ITEMS tab of the results table, a DOWNLOAD button is available in the right upper corner. When pressed, the following window is shown:
 
-<a href="download_function">
-<img src="images/download_function.png" align="center" height="200" width="380">
-</a>
+<img src="images/download_function.png" width="380">
+
 
 By clicking on the DOWNLOAD button in the window left bottom corner, the user can download a files.txt file that contains the URLs to download the region data files selected by the performed query. 
 The URLs correspond to endpoints of our local system. For specific sources (e.g., Cistrome) these are not available yet; therefore, for those files we do not provide any link.
