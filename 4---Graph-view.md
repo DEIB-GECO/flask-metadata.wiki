@@ -8,9 +8,8 @@ By hovering over nodes, the user can read the node's specific properties, which 
 
 Nodes are mobile and can be moved by the user with drag-and-drop, in case information is not completely readable.
 The reset button 
-<a href="reset">
-<img src="images/reset.png" align="center" height="30" width="30">
-</a>
+<img src="images/reset.png" width="30">
+
 allows the user to re-base the graph, by moving it to the center of the page, and visualize all the nodes inside the visible space.
 
 
