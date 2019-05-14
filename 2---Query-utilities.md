@@ -1,5 +1,5 @@
 At the top of the interface there is the **Query utilities** section
-![general_settings](images/general_settings.png "general_settings")
+![query_utilities](images/query_utilities.png "query_utilities")
 This contains:
 * Predefined queries drop-down: a number of interesting queries that demonstrate the usefulness of our interface. 
 As a special option, the user can also chose the "Clear fields" predefined query which allows to reset the pre-existing 
