@@ -1,5 +1,5 @@
 The top bar has the following appearance:
-![overall process](images/top-bar.png "overall process")
+![top-bar_new](images/top-bar_new.png "top-bar_new")
 
 All words are clickable:
 

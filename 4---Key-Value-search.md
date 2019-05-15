@@ -49,59 +49,59 @@ As an example, we show the result of clicking on the values related to the key `
 
 In the example, we have selected as possible values `chol` and `kich` (respectively, Cholangiocarcinoma 
 and Kidney Chromophobe).
-To make the choice effective, we press <img src="images/APPLY_button.png" width="30">.
-In case the choice need to be reset, we press <img src="images/CANCEL_button.png" width="30">.
-Note that, when a key-search is running with a specific string, until either the APPLY or the CANCEL buttons 
-are clicked, all other search options (specifically the upper Data search part and the key-value search bar) are disabled.
-This is to prevent reaching inconsistencies in the shown results shown.
+
+Note that, in order to select items that have a specific key regardless of the associated value, the user should open
+the tab which contains the related values, select 'All' in the 'Rows per page' option to visualize all values in a single page, 
+and select all values at one time by using the checkbox at the top of the table as indicated in the image.
+
+![key_search_original_values_all_click](images/key_search_original_values_all_click.png "key_search_original_values_all_click")
+
  
 ##### Value-search results
 Value-search works in a very similar way as the key-search. In both Genomic Conceptual Model part and the Original 
 key-value pairs we show all key-value pairs in which the value contains (in _exact_ or _non-exact_ match mode)
 the input string.
 
-When a _non-exact_ key-search is performed using the string 'disease', we retrieve all key-value metadata pairs in which 
-the key contains such string.
+When a _non-exact_ value-search is performed using the string 'tumor', we retrieve all key-value metadata pairs in which 
+the value contains such string.
 In this example, the **Genomic Conceptual Model** section shows the following results:
 
-![key_search_gcm](images/key_search_gcm.png "key_search_gcm")
+![value_search_gcm](images/value_search_gcm.png "value_search_gcm")
 
-Note that this is an informative table, listing the resulting keys that can be found in the Genomic Conceptual Model. 
-These attributes should be queried using the upper part of the interface, i.e., the [Data search](3---Data-search) section.
-As a further information we indicate the number of distinct values available for that attribute and list the first random ten.
+This table lists the resulting key-value pairs retrieved in the curated metadata.
+
+These attributes could also be queried using the upper part of the interface, i.e., the [Data search](3---Data-search) section.
+As a further information we indicate the number of items which feature that pair in their metadata.
 
 The **Original key-value pairs** section shows the following results:
 
-![key_search_original](images/key_search_original.png "key_search_original")
+![value_search_original](images/value_search_original.png "value_search_original")
 
-We only show the first 5 results, while from the interface it is possible to visualize all 38 by choosing 
-'All' in the 'Rows per page:' option at the bottom of the table.
-For each key we indicate the number of distinct values available for that key. The user can visualize and select values of interest by 
-clicking on <img src="images/values_button.png" width="30">.
-As an example, we show the result of clicking on the values related to the key `biospecimen__admin__disease_code`.
+We only show the first 5 results, while from the interface it is possible to visualize all 195 by choosing 
+'All' in the 'Rows per page' option at the bottom of the table. 
 
-![key_search_original_values](images/key_search_original_values.png "key_search_original_values")
+The user can select the proposed pairs one by one or, alternatively, all the pairs currently shown in the Genomic Data Model table
+and in the Original key-value pairs table, by using the checkbox at the top left of the table, which automatically
+sets a check symbol on all rows.
 
-In the example, we have selected as possible values `chol` and `kich` (respectively, Cholangiocarcinoma 
-and Kidney Chromophobe).
+#####Saving the query
+
 To make the choice effective, we press <img src="images/APPLY_button.png" width="30">.
 In case the choice need to be reset, we press <img src="images/CANCEL_button.png" width="30">.
 Note that, when a key-search is running with a specific string, until either the APPLY or the CANCEL buttons 
 are clicked, all other search options (specifically the upper Data search part and the key-value search bar) are disabled.
- 
+This is to prevent reaching inconsistencies in the shown results shown.
 
+INSERT HERE SCREENSHOT OF EXPANSION PANEL WITH SELECTED QUERY 
 
-
-
-
-
-
-
-
-
-
+Form of downloaded query
 
 Interaction with previous searches (DELETE KV)
+
+
+
+
+
 
 In the following example, the user is choosing all items that have Data type of either "copy number segment" **or** "exon quantification", **and** that have Assembly "grch38" **and** Gender "male".
 

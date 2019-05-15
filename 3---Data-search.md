@@ -20,6 +20,8 @@ being sequenced (derived from a tissue or a cell culture) and its preparation, i
 
 For each part, multiple attributes are included, making available several values that can be selected through drop-down menus.
 The user can compose desired queries by combining values from all the drop-down menus. 
+Note that, in all drop-down menus, the special value N/D indicates null values 
+(i.e., it enables to select items that do not feature that particular attribute).
 Queries retrieve a list of items, i.e., processed region data files.
 
 ![data_search_table](images/data_search_table.png "data_search_table")
@@ -49,3 +51,12 @@ As a default, Min.age and Max.age contain the minimum and maximum ages available
 If non-valid boundaries are inserted (e.g., Min.age lower than default or Max.age higher than default), 
 the query automatically selects the default boundaries. 
 CLEAR resets the filter on age and deletes it from the current query.
+
+####Synonym search
+Note that when we input the query: `{"cell":["imr-90","imr90","imr90 fetal lung fibroblast cell line","imr90 fetal lung fibroblasts cell line"]}`, 
+we find the same results as if we just input `{ "cell": [ "imr-90"] }` with the Synonym option enabled. 
+This shows the benefit of the enrichment procedure, which uses alternative spellings, wordings, terms to express the same concept.
+...
+
+####Expanded search
+...
