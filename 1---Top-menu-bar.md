@@ -1,9 +1,9 @@
 The top bar has the following appearance:
-![top-bar_new](images/top-bar_new.png "top-bar_new")
+![top_bar_new](images/top_bar_new.png "top_bar_new")
 
 All words are clickable:
 
-* **REPOSITORY**VIEVER: goes back to main search page
+* **REPOSITORY**VIEWER: goes back to main search page
 * **GMQL**: opens the GenoMetric Query Language (GMQL) interface, our high-level, declarative language that allows to write queries to process globally the integrated datasets
 * **API** DOC: opens the API documentation
 * **WIKI**: opens this Wiki documentation
