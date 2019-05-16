@@ -55,9 +55,9 @@ The age field needs particular attention as it works in a different way with res
 The user can specify a minimum age value, a maximum age value, and a temporal unit. 
 The N/D flag can be checked to include items where the age is not defined. 
 When the parameters are set, APPLY must be pressed to make the selection effective. 
-As a default, Min.age and Max.age contain the minimum and maximum ages available in the selected result items. 
-If non-valid boundaries are inserted (e.g., Min.age lower than default or Max.age higher than default), 
-the query automatically selects the default boundaries. 
+Under the Min.age (respectively Max.age) field we indicate (in grey small font) the minimum (respectively maximum) age value available in the currently selected dataset.
+If non-valid numbers are inserted (e.g., Min.age lower or Max.age higher than the shown boundaries), 
+the query will return  an empty result set. 
 CLEAR resets the filter on age and deletes it from the current query.
 
 #### Synonym search
