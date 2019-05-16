@@ -108,11 +108,11 @@ This results in 216 items, divided in three datasets as indicated in the DATASET
 
 In the RESULT ITEMS tab the user can sort fields and put the Donor ID column in the first positions. 
 This can be used to order the results based on the patient identification string.
-The user may then download these results using the <img src="images/DOWNLOAD_TABLE_button.png" width="60"> button
+The user may then download these results using the <img src="images/DOWNLOAD_TABLE_button.png" width="100"> button
 in the RESULT ITEMS tab. 
 
 Alternatively, the dataset can be analyzed using an analysis tool such as GMQL. 
-By clicking on <img src="images/GMQL_button.png" width="60"> the user can retrieve the selection query
+By clicking on <img src="images/GMQL_button.png" width="70"> the user can retrieve the selection query
 ready to be pasted in [GMQL interface](www.gmql.eu) where results can be aggregated by patient using operations
 such as JOIN or GROUP BY. For more details please refer to the system [documentation](http://www.bioinformatics.deib.polimi.it/genomic_computing/GMQLsystem/documentation.html).
 
