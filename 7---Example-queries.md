@@ -7,11 +7,11 @@ If we perform the following query:
 `{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`
 
 we retrieve 2 items from CISTROME, 41 items from ENCODE,  and 4778 items from GDC (TCGA program) as it can be observed in the "SOURCE COUNT" tab. 
-<img src="images/prostate_adenocarcinoma.png" width="400">
+<img src="images/prostate_adenocarcinoma.png" width="450">
 
 The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME, two different datasets from ENCODE, and 7 different datasets from GDC (TCGA program).
 
-<img src="images/prostate_adenocarcinoma_ds.png" width="500">
+<img src="images/prostate_adenocarcinoma_ds.png" width="600">
 
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
@@ -81,7 +81,7 @@ This first selection finds 4793 items as a result.
 We are not sure if the 'IDR' peaks information is available in this structured data part, 
 so we try and find it in the Key-Value search module.
 We perform a search using the 'Value' option, in non-exact mode, and type in 'IDR%peaks'
-in order to find all metadata which contain these two words regardless of their distance in the string
+in order to find all metadata which contain these two words regardless of their distance in the string.
 
 The result of the search follows:
 ![example_6_kv](images/example_6_kv.png "example_6_kv")
@@ -96,7 +96,7 @@ that has narrowed down the result set to 933 items.
 ### Example 7 (combining different data types)
 We would like to extract items of tumor patients affected by breast invasive carcinoma 40 years old or younger. 
 We would like to combine data of gene expression, methylation levels and mutations for the same patients.
-In order for us to be able and analyze data together it should be all in the same assembly, let us select 'GRCh38'.
+In order for us to be able to analyze data together it should be all in the same assembly, let us select 'GRCh38'.
 
 To this extent we can perform the selection:
 `disease: ['breast invasive carcinoma'], assembly: ['grch38'], data_type: ['gene expression quantification', 'methylation beta value', 'masked somatic mutation'], is_healthy: ['false'], age: {min_age: 9490, max_age: 14600, null: false}`
@@ -108,11 +108,11 @@ This results in 216 items, divided in three datasets as indicated in the DATASET
 
 In the RESULT ITEMS tab the user can sort fields and put the Donor ID column in the first positions. 
 This can be used to order the results based on the patient identification string.
-The user may then download these results using the <img src="images/DOWNLOAD_TABLE_button.png" width="30"> button
+The user may then download these results using the <img src="images/DOWNLOAD_TABLE_button.png" width="60"> button
 in the RESULT ITEMS tab. 
 
 Alternatively, the dataset can be analyzed using an analysis tool such as GMQL. 
-By clicking on <img src="images/GMQL_button.png" width="30"> the user can retrieve the selection query
+By clicking on <img src="images/GMQL_button.png" width="60"> the user can retrieve the selection query
 ready to be pasted in [GMQL interface](www.gmql.eu) where results can be aggregated by patient using operations
 such as JOIN or GROUP BY. For more details please refer to the system [documentation](http://www.bioinformatics.deib.polimi.it/genomic_computing/GMQLsystem/documentation.html).
 

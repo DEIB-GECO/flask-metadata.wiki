@@ -12,20 +12,20 @@ The most critical aspect of the interface is the interplay between the [Data sea
 the [Key-value search](4---Key-Value-search), and the [Results visualization](5---Results-visualization) parts.
 
 In the upper part (Data search) we provide the search functionality over structured data. 
-We have well-curated attributes and their content can be set on three levels: 
+We display well-curated attributes, whose content can be set on three levels: 
 the original one, 
 the one containing synonyms and alternative syntax, 
-the one with ontological expansion.
+and the one with ontological expansion.
 Below, in the Key-Value search part, we provide the possibility to search using key-value metadata, 
 as it was retrieved from original sources.
 The two parts can be used independently from each other or together to produce articulated interplays.
 At the bottom (Results visualization) we show the results of the input queries. 
 
-Search results can be exploited using the procedures described in the page [Use results](6---Use-results)
+Search results can be exploited using the procedures described in the [Use results](6---Use-results) page.
 
-A number of interesting queries are described in the page [Example queries](7---Example-queries) and made available in the interface in the drop-down menu "Predefined queries".
+A number of interesting queries are described in the [Example queries](7---Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
 
-All services used in the interfaces are implemented using our [Repo-Viewer RESTful API](http://geco.deib.polimi.it/repo-viewer/api).
+All services used in the interface are implemented using our [Repo-Viewer RESTful API](http://geco.deib.polimi.it/repo-viewer/api).
 
 ### Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari |
