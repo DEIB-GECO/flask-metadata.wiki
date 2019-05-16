@@ -6,13 +6,13 @@ In other words, the results table is updated whenever the user either adds or re
 drop-down menu element or types/deletes text directly in the text field).
 
 In the [Key-Value search](4---Key-Value-search) section, to trigger changes in the submitted query, the user needs to press 
-<img src="images/APPLY_button.png" width="50"> which consequently registers the choice.
+<img src="images/APPLY_button.png" width="60"> which consequently registers the choice.
 
 At the bottom of the page we provide results section. 
 The blue bar presents three different tabs to the user:
-* SOURCE COUNT: lists the number of items aggregated by origin data source
-* DATASET COUNT: lists number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/))
-* RESULT ITEMS: shows a description of the found items, each one corresponding to a genomic region data file
+* SOURCE COUNT: lists the number of items aggregated by origin data source;
+* DATASET COUNT: lists number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/));
+* RESULT ITEMS: shows a description of the found items, each one corresponding to a genomic region data file.
 
 ### RESULT ITEMS
 As an example, using the query
@@ -37,7 +37,7 @@ contributing to a single item.
 In the specific example, rows are 8740 in the aggregated mode, while 8757 in the replicated mode, 
 meaning that there items derived from multiple technical or biological replicates.
 
-The <img src="images/SORT_FIELD_button.png" width="30"> button allows to reorganize the table visualization by selecting/deselecting
+The <img src="images/SORT_FIELD_button.png" width="60"> button allows to re-organize the table visualization by selecting/deselecting
 fields to be visualized or hidden and by drag-and-dropping the attributes in different positions.
 
 For each item, when available, we provide the following fields:
@@ -68,6 +68,7 @@ number segments”, “gene expression quantification”)
 - Gender: the gender/sex of the individual
 - Age: the age of the individual from which the biological sample was derived (or cell line established).
 - Ethnicity: the ethnicity/race information of the individual
+- Donor ID: the identifier of the donor of the biological material (either a patient or the individual from which a cell line was started)
 - Dataset: the name of the dataset containing the region data file corresponding to the item in our system, useful to aggregate homogeneous items with common properties
 - File Format: the item data file format (e.g., “bed”, “narrowPeak”, “broadPeak”)
 - Is Annotation: Boolean value to denote an item containing annotation information (i.e., Is Annotation = true), or an item containing experimental data (i.e., Is Annotation = false) 
@@ -79,7 +80,7 @@ number segments”, “gene expression quantification”)
 - Project Name: the project context in which items are created
 - Source Page: link (or more links) to view the page related to the item on the original source
 
-Not available by default, but selectable through the <img src="images/SORT_FIELD_button.png" width="30"> button
+Not available by default, but selectable through the <img src="images/SORT_FIELD_button.png" width="60"> button
 we make available also:
 - Biological Replicate Number: progressive number of biosample on which the experimental protocol was performed
 - Technical Replicate Number: progressive number of distinct replicates from the same biosample (each treated identically)
@@ -89,10 +90,10 @@ we make available also:
 
 Note that most of the described fields can be used to order the rows of the table.
 This can be enforced by clicking on the desired column name where an arrow, indicating the ascending (up) or descending (down) order
-appears by hovering. For example the ascending order by Source ID corresponds to <img src="images/field_order_pointer.png" width="60">.
+appears by hovering. For example the ascending order by Source ID corresponds to <img src="images/field_order_pointer.png" width="100">.
 
 To understand which items are belonging to different replicates (thus the 'Aggregated' and the 'Replicated' modes show different row counts):
-- Press <img src="images/SORT_FIELD_button.png" width="30"> button and, 
+- Press <img src="images/SORT_FIELD_button.png" width="60"> button and, 
 at the end of the list, select both Technical Replicate Count and Biological 
 Replicate Count, move them at the beginning of the list, press APPLY
 - Use the 'Aggregated' mode
@@ -101,9 +102,9 @@ Replicate Count, move them at the beginning of the list, press APPLY
 - Visualize 100 Rows per page
 
 We show an excerpt of the first lines 
-![results_replicate_counts](images/results_replicate_counts.png "results_replicate_counts").
+![results_replicate_counts](images/results_replicate_counts.png "results_replicate_counts")
 We can observe that two items derive from three technical replicates and many (13 to be precise)
-derive from two technical replicats. This explains the mismatch of 17 rows between the Aggregated and the Replicated mode visualization.
+derive from two technical replicates. This explains the mismatch of 17 rows between the Aggregated and the Replicated mode visualization.
 
 
 
@@ -112,7 +113,7 @@ This tab shows the number of items aggregated by source name.
 Results can be ordered by Source name or Count number of available items.
 For the example query, 150 items are available from CISTROME datasets, 26 from ENCODE datasets, and 8564 from the TCGA datasets.
 
-<img src="images/source_count_new.png" width="500">
+<img src="images/source_count_new.png" width="600">
 
 
 ### DATASET COUNT
@@ -120,4 +121,4 @@ This tab shows the number of items aggregated by dataset name.
 Results can be ordered by Dataset name or Count number of available items.
 The result for the example query is shown below:
 
-<img src="images/dataset_count_new.png" width="500">
+<img src="images/dataset_count_new.png" width="600">
