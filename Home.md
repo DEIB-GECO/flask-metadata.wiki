@@ -8,6 +8,19 @@ The search server interface is composed by modules, described in the following p
 1. [Key-value search](4---Key-Value-search)
 1. [Results visualization](5---Results-visualization)
 
+The most critical aspect of the interface is the interplay between the [Data search](3---Data-search), 
+the [Key-value search](4---Key-Value-search), and the [Results visualization](5---Results-visualization) parts.
+
+In the upper part (Data search) we provide the search functionality over structured data. 
+We have well-curated attributes and their content can be set on three levels: 
+the original one, 
+the one containing synonyms and alternative syntax, 
+the one with ontological expansion.
+Below, in the Key-Value search part, we provide the possibility to search using key-value metadata, 
+as it was retrieved from original sources.
+The two parts can be used independently from each other or together to produce articulated interplays.
+At the bottom (Results visualization) we show the results of the input queries. 
+
 Search results can be exploited using the procedures described in the page [Use results](6---Use-results)
 
 A number of interesting queries are described in the page [Example queries](7---Example-queries) and made available in the interface in the drop-down menu "Predefined queries".
