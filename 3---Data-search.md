@@ -63,7 +63,7 @@ CLEAR resets the filter on age and deletes it from the current query.
 #### Synonym search
 Note that when we input the query `cell: [ 'imr-90']` using the 'Synonym' option, 
 we find the same results as if we input 
-`cell: ['imr-90','imr90','imr90 fetal lung fibroblast cell line','imr90 fetal lung fibroblasts cell line']`
+`cell: ['imr-90','imr90','imr90 fetal lung fibroblasts cell line']`
 using the 'Original' option. 
 This simple case shows the benefit of the enrichment procedure, which uses alternative spellings, 
 wordings, terms to express the same concept.
