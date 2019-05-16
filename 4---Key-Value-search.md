@@ -1,18 +1,18 @@
-The **Key-value search** section, just below the Data search section allows searching data without a clear knowledge
-of the attribute names and data content. 
+The **Key-value search** section, just below the Data search section, allows searching data without 
+having a previous knowledge of the attribute names and data content. 
 We provide this additional tool for the user who wants to explore the original data in its entirety.
 Alternatively, it can be employed to further refine an already active [Data search](3---Data-search).
   
 ![key_value_search](images/key_value_search.png "key_value_search")
   
 As a first choice, the user should select between:
-* **Key**-based search: free text search over all attributes (i.e., keys), including original metadata and GCM fields.
+* **Key**-based search: free text search over all attributes (i.e., keys), including original metadata and GCM fields;
 * **Value**-based search: free text search over all values, including original metadata and GCM field values.
 
 In the Search text field the user inputs the string to be searched among all original metadata.
 
 In both Key and Value scenarios, the search can be performed choosing among two modes:
-* **Exac**t match: allows to search strings (keys or values) that _start and end_ as the input string.
+* **Exac**t match: allows to search strings (keys or values) that _start and end_ as the input string;
 * **Non-exact** match: allows to search strings (keys or values) that _contain_ the input string.
 
 Note that also spaces, punctuation and underscores are considered, both as first and last characters 
@@ -22,7 +22,7 @@ When used, this character has the meaning of "a string of any length and any cha
 For example, if we search 
 `tissue%type` with _non-exact match_ mode, we can retrieve these matching keys:
 
-<img src="images/modulo_search.png" width="750">
+<img src="images/modulo_search.png" width="400">
 
 Note that the user may intend to search exactly the symbol '%', for example contained in URLs or percentage 
 levels specifications (e.g., 90-99%). In such case, the symbol needs to be escaped with a backslash, i.e., \\%.
@@ -45,8 +45,7 @@ The **Original key-value pairs** section shows the following results:
 
 We only show the first 5 results, while from the interface it is possible to visualize all 38 by choosing 
 'All' in the 'Rows per page:' option at the bottom of the table.
-For each key we indicate the number of distinct values available for that key. The user can visualize and select values of interest by 
-clicking on <img src="images/values_button.png" width="30">.
+For each key we indicate the number of distinct values available for that key. The user can visualize and select values of interest by clicking on <img src="images/values_button.png" width="35">.
 As an example, we show the result of clicking on the values related to the key `biospecimen__admin__disease_code`.
 
 ![key_search_original_values](images/key_search_original_values.png "key_search_original_values")
@@ -90,10 +89,10 @@ sets a check symbol on all rows.
 
 ##### Saving the query
 
-To make the choice finally effective, we press <img src="images/APPLY_button.png" width="50">.
-In case the choice need to be reset, we press <img src="images/CANCEL_button.png" width="50">.
+To make the choice finally effective, we press <img src="images/APPLY_button.png" width="60">.
+In case the choice need to be reset, we press <img src="images/CANCEL_button.png" width="60">.
 Note that, when a key-search is running with a specific string, until either the 
-<img src="images/APPLY_button.png" width="50"> or the <img src="images/CANCEL_button.png" width="50"> 
+<img src="images/APPLY_button.png" width="60"> or the <img src="images/CANCEL_button.png" width="60"> 
 buttons are clicked, all other search options are disabled (specifically the upper Data search part and the 
 key-value search bar). This is necessary to prevent inconsistencies in the shown results.
 
@@ -106,14 +105,14 @@ It memorizes the information of the search (the searched key was `disease`
 and the exact mode was `false`)  and reports that nothing was selected in the Genomic Conceptual Model part (i.e., gcm)
 while in the Original key-value pairs part the selection framed items with the key `biospecimen__admin__disease_code` 
 and related values either `chol` or `kich`.
-A previously applied search can later be dismissed by pressing the <img src="images/delete_kv.png" width="50"> button.
+A previously applied search can later be dismissed by pressing the <img src="images/delete_kv.png" width="60"> button.
 
 #### Query composition
 
 This part of the interface interface allows to choose multiple keys and values at a time. 
 Note that, at each single search session (i.e., one **Selected query** panel), multiple selected 
-key-value pairs are intended as alternative.
-Key-value pairs selected in different search sessions, instead, are intended as coexisting conditions in the resulting item set.
+key-value pairs are intended as _alternative_.
+Key-value pairs selected in different search sessions, instead, are intended as _coexisting_ conditions in the resulting item set.
 
 ![selected_query_kv_multiple](images/selected_query_kv_multiple.png "selected_query_kv_multiple")
 
