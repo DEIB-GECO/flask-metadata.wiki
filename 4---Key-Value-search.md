@@ -88,7 +88,7 @@ The user can select the proposed pairs one by one or, alternatively, all the pai
 
 To make the choice finally effective, the user must press <img src="images/APPLY_button.png" width="60">.
 In case the choice needs to be reset, the user can press <img src="images/CANCEL_button.png" width="60">.
-Note that, when a key-search is running with a specific string, until either the 
+Note that, when a key value search is running with a specific string, until either the 
 <img src="images/APPLY_button.png" width="60"> or the <img src="images/CANCEL_button.png" width="60"> 
 buttons are clicked, all other search options are disabled (specifically the upper Data search part and the 
 key-value search bar). This is necessary to prevent inconsistencies in the shown results.
