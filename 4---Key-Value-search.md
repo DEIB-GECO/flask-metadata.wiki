@@ -54,8 +54,7 @@ In the example, we have selected as possible values `chol` and `kich` (respectiv
 and Kidney Chromophobe).
 
 Note that, in order to select items that have a specific key regardless of the associated value, the user should open
-the tab which contains the related values, select 'All' in the 'Rows per page' option to visualize all values in a single page, 
-and then select all values at one time by using the checkbox at the top of the table as indicated in the image.
+the tab which contains the related values, select 'All' in the 'Rows per page' option to visualize all values in a single page, and then select all values at one time by using the checkbox at the top of the table, as indicated in the following image.
 
 ![key_search_original_values_all_click](images/key_search_original_values_all_click.png "key_search_original_values_all_click")
 
