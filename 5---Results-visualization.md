@@ -79,7 +79,7 @@ number segments”, “gene expression quantification”)
 - Project Name: the project context in which items are created
 - Source Page: link (or more links) to view the page related to the item on the original source
 
-Not available by default, but selectable through the <img src="images/SORT_FIELD_button.png" width="60"> button
+Not available by default, but selectable through the <img src="images/SORT_FIELD_button.png" width="60"> button,
 we make available also:
 - Biological Replicate Number: progressive number of biosample on which the experimental protocol was performed
 - Technical Replicate Number: progressive number of distinct replicates from the same biosample (each treated identically)
