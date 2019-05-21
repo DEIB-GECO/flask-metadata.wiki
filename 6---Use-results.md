@@ -1,4 +1,4 @@
-Region data files can be downloaded individually from the interface by using: 
+Region data files can be downloaded individually from the interface RESULTS TABLE tab by using: 
 
 * Source URI: clickable link to download the region data file corresponding to the selected item from the origin source (or to access the origin Web page, when a link is not available)
 ![one_line_source](images/one_line_source_new.png "one_line_source")
