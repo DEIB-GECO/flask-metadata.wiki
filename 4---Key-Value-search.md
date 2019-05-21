@@ -6,8 +6,8 @@ Alternatively, it can be employed to further refine an already active [Data sear
 ![key_value_search](images/key_value_search.png "key_value_search")
   
 As a first choice, the user should select between:
-* **Key**-based search: free text search over all attributes (i.e., keys), including original metadata and GCM fields;
-* **Value**-based search: free text search over all values, including original metadata and GCM field values.
+* **Key**-based search: free text search over all attributes names (i.e., keys), including original metadata and GCM field names;
+* **Value**-based search: free text search over all attribute values, including original metadata and GCM field values.
 
 In the Search text field the user inputs the string to be searched among all original metadata.
 
