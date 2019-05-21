@@ -11,13 +11,11 @@ We allow to set three different levels of semantic enrichment:
 The field **Selected query** is dynamically compiled to show in a single point which values have 
 been selected in the table below. 
 
-The search can be performed in a table which contains general characteristics or 
-properties of genomic region data files.
+The search can be defined in a table which contains general characteristics or properties of genomic region data files.
 It is organized in four parts:
 * **Management**: contains information on the organizations/projects which are behind the production of each experiment;
 * **Extraction**: encapsulates information useful to retrieve items which are homogeneous for data analysis;
-* **Biology**:  describes the biological process observed in the experiment, in particular the sample
-being sequenced (derived from a tissue or a cell culture) and its preparation, including its donor;
+* **Biology**:  describes the biological process observed in the experiment, in particular the sample being sequenced (derived from a tissue or a cell culture) and its preparation, including its donor;
 * **Technology**: includes the technological process and features analyzed in the experiment.
 
 For each part, multiple attributes are included, making available several values that can be selected through drop-down menus.
