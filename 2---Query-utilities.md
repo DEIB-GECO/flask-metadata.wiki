@@ -2,7 +2,7 @@ At the top of the interface there is the **Query utilities** section
 ![query_utilities](images/query_utilities.png "query_utilities")
 that contains:
 * Predefined queries drop-down: a number of interesting queries that demonstrate the usefulness of our interface. 
-As a special option, the user can also chose the "Clear fields" predefined query which allows to reset the pre-existing 
+As a special option, the user can also chose the "Clear Fields" predefined query which allows to reset the pre-existing 
 selected attribute values and restart with a new query.
 * DONWLOAD QUERY button: when pressed, it downloads a query.txt file which contains the json document corresponding to 
 the query performed on the system (this corresponds to the string input).
