@@ -110,7 +110,7 @@ derive from two technical replicates. This explains the mismatch of 17 rows betw
 ### SOURCE COUNT
 This tab shows the number of items aggregated by source name.
 Results can be ordered by Source name or Count number of available items.
-For the example query, 150 items are available from CISTROME datasets, 26 from ENCODE datasets, and 8564 from the TCGA datasets.
+For the example query, 150 items are available from Cistrome datasets, 26 from ENCODE datasets, and 8564 from the TCGA datasets.
 
 <img src="images/source_count_new.png" width="600">
 
