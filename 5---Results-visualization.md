@@ -11,7 +11,7 @@ In the [Key-Value search](4---Key-Value-search) section, to trigger changes in t
 At the bottom of the page we provide results section. 
 The blue bar presents three different tabs to the user:
 * SOURCE COUNT: lists the number of items aggregated by origin data source;
-* DATASET COUNT: lists number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/));
+* DATASET COUNT: lists the number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/));
 * RESULT ITEMS: shows a description of the found items, each one corresponding to a genomic region data file.
 
 ### RESULT ITEMS
