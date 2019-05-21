@@ -91,7 +91,7 @@ In case the choice needs to be reset, the user can press <img src="images/CANCEL
 Note that, when a key value search is running with a specific string, until either the 
 <img src="images/APPLY_button.png" width="60"> or the <img src="images/CANCEL_button.png" width="60"> 
 button is clicked, all other search options are disabled (specifically the upper Data search part and the 
-key-value search bar). This is necessary to prevent inconsistencies in the shown results.
+Key-value search bar). This is necessary to prevent inconsistencies in the shown results.
 
 Once the choice is accepted, it is registered as a **Selected query** panel.
 As an example we show the one corresponding to the first key-search described in this page.
