@@ -30,7 +30,7 @@ Following/previous pages can be visualized using the left/right arrows.
 The Replicated/Aggregated options are available to distinguish between two types of visualization.
 In both, each row refers to one item:
 * in the **aggregated view**, in case the item is derived from multiple Replicates/Biosamples/Donors,
-some attributes may have multiple values concatenated the pipe "\|" symbol;
+some attributes may have multiple values concatenated by the pipe "\|" symbol;
 * in the **replicated view** there is one row for each different Replicate (and consequently Biosample/Donor) 
 contributing to a single item.
 
