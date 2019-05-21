@@ -1,6 +1,6 @@
 The **Data search** section serves as a primary tool for querying the repository.
 It is based on the choice of a restricted number of attributes which are considered relevant for many genomic sources and
-are present in most of them (sometimes just for specific data types, e.g., 'Target' and 'Antibody' are only available in Chip-seq data).
+are present in most of them (sometimes just for specific data types, e.g., 'Target' and 'Antibody' are only available in ChIP-seq data).
 
 We allow to set three different levels of semantic enrichment:
 ![data_search](images/data_search.png "data_search")
