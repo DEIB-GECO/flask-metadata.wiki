@@ -9,7 +9,7 @@ If we perform the following query:
 we retrieve 2 items from CISTROME, 41 items from ENCODE,  and 4778 items from GDC (TCGA program) as it can be observed in the "SOURCE COUNT" tab. 
 <img src="images/prostate_adenocarcinoma.png" width="450">
 
-The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME, two different datasets from ENCODE, and 7 different datasets from GDC (TCGA program).
+The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME (containing 2 samples/items), two different datasets from ENCODE (containing 4 and 37 samples/items, respectively), and 7 different datasets from GDC (TCGA program).
 
 <img src="images/prostate_adenocarcinoma_ds.png" width="600">
 
