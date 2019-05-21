@@ -9,7 +9,7 @@ the query performed on the system (this corresponds to the string input).
 * UPLOAD QUERY button: when pressed, it allows to upload a .txt file which contains a prepared query in the form: `{"gcm":{},"type":"original","kv":{}}` (i.e., the same format as a downloaded query).
 When the file is selected in the local file system and "Open" is pressed, the system is automatically updated, by showing the items and statistics corresponding to the new selection. 
 
-When we choose, for example, the Example 1 - disease content from multiple sources, in the **Selected query** field we observe
+When we choose, for example, the "Example 1 - disease content from multiple sources", in the **Selected query** field we observe
 e.g., `disease: ['prostate adenocarcinoma'], assembly: ['grch38']`, which corresponds to automatic filling of the related 
 drop-down fields. 
 If the query is downloaded, it corresponds to:
