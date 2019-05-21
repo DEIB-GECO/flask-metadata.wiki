@@ -130,7 +130,7 @@ We show such filters in the following image:
 
 ![example_8_kv](images/example_8_kv.png "example_8_kv")
 
-Selecting the 'hotspot' pipeline, the 'open chromatin' feature, and the manually_curated__region_type = broad, reduces the set to 4 items.
+Selecting the 'hotspot' pipeline, the 'open chromatin' feature, and the manually_curated__region_type = broad, reduces the set to 2 items.
 Then, we use the Key-search to find metadata that contain the 'fdr' word and chose to apply the manually_curated__fdr_threshold = 0.01 filter,
 which reduces our results to only one item.
 
