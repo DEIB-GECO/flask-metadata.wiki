@@ -64,10 +64,10 @@ we find the same results as if we input
 `cell: ['imr-90','imr90','imr90 fetal lung fibroblasts cell line']`
 using the 'Original' option. 
 This simple case shows the benefit of the enrichment procedure, which uses alternative spellings, 
-wordings, terms to express the same concept.
+wordings, and terms to express the same concept.
 
 #### Expanded search
-Note that when we input the query `tissue: ['uterus']` using the 'Expanded', we find 16,851 items.
+Note that when we input the query `tissue: ['uterus']` using the 'Expanded' option, we find 16,851 items.
 To obtain the same set of items using the 'Original' option, which are the same results as if we input
 `tissue: ['uterus', 'uterus nos', 'corpus uteri', 'cervix uteri', 'cervical', 'cervix', 'endometrium', 'endometrial']`
 using the 'Original' option.
