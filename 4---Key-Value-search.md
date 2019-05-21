@@ -28,7 +28,7 @@ For example, if we search
 Note that the user may intend to search exactly the symbol '%', for example contained in URLs or percentage 
 levels specifications (e.g., 90-99%). In such case, the symbol needs to be escaped with a backslash, i.e., \\%.
 
-#### Key-search results
+#### Key-value search results
 This specific search works by matching an input against all the original attributes (i.e., keys) available in our system.
 For example, when a _non-exact_ key-search is performed using the string 'disease', we retrieve all key-value metadata pairs in which 
 the key contains such string.
