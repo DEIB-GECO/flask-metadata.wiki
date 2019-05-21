@@ -29,9 +29,8 @@ Note that the user may intend to search exactly the symbol '%', for example cont
 levels specifications (e.g., 90-99%). In such case, the symbol needs to be escaped with a backslash, i.e., \\%.
 
 #### Key-search results
-This specific search works by matching an input against all the original attributes (i.e., keys) available in our system.
-For example, when a _non-exact_ key-search is performed using the string 'disease', we retrieve all key-value metadata pairs in which 
-the key contains such string.
+This specific search works by matching an input against all the original attribute names (i.e., keys) available in our system.
+For example, when a _non-exact_ key-search is performed using the string 'disease', we retrieve all key-value metadata pairs in which the key contains such string.
 In this example, the **Genomic Conceptual Model** section shows the following results:
 
 ![key_search_gcm](images/key_search_gcm.png "key_search_gcm")
