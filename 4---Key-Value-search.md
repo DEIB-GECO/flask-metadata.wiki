@@ -15,6 +15,7 @@ In both Key and Value scenarios, the search can be performed choosing among two 
 * **Exac**t match: allows to search strings (keys or values) that _start and end_ as the input string;
 * **Non-exact** match: allows to search strings (keys or values) that _contain_ the input string.
 
+In both cases the search is case insensitive.
 Note that also spaces, punctuation and underscores are considered, both as first and last characters 
 (for example '\_', a common character used as separator of words in keys, and '\_\_', used as separator of groups in keys).
 In both modes, we allow the use of a special character: **%**.
