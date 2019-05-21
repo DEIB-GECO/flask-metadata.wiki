@@ -93,8 +93,8 @@ Note that, when a key value search is running with a specific string, until eith
 button is clicked, all other search options are disabled (specifically the upper Data search part and the 
 Key-value search bar). This is necessary to prevent inconsistencies in the shown results.
 
-Once the choice is accepted, it is registered as a **Selected query** panel.
-As an example we show the one corresponding to the first key-search described in this page.
+Once the choice is accepted, it is registered in the **Selected query** panel.
+As an example, we show the one corresponding to the first key-search described in this page.
 
 ![selected_query_kv](images/selected_query_kv.png "selected_query_kv")
 
