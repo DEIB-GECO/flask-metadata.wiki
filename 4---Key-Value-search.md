@@ -82,9 +82,7 @@ The **Original key-value pairs** section shows the following results:
 We only show the first 5 results, while from the interface it is possible to visualize all 195 by choosing 
 'All' in the 'Rows per page' option at the bottom of the table. 
 
-The user can select the proposed pairs one by one or, alternatively, all the pairs currently shown in the Genomic Data Model table
-and in the Original key-value pairs table, by using the checkbox at the top left of the table, which automatically
-sets a check symbol on all rows.
+The user can select the proposed pairs one by one or, alternatively, all the pairs currently shown in the Genomic Conceptual Model table and in the Original key-value pairs table, by using the checkbox at the top left of each of the two tables, which automatically sets a check symbol on all rows.
 
 ##### Saving the query
 
