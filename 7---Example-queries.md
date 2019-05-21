@@ -94,7 +94,7 @@ Once we apply this further filter, we observe the selected query:
 that has narrowed down the result set to 933 items.
 
 ### Example 7 - combining different data types
-We would like to extract items of tumor patients affected by breast invasive carcinoma 40 years old or younger. 
+We would like to extract items of tumor patients affected by breast invasive carcinoma, 40 years old or younger. 
 We would like to combine data of gene expression, methylation levels and mutations for the same patients.
 In order for us to be able to analyze data together it should be all in the same assembly, let us select 'GRCh38'.
 
