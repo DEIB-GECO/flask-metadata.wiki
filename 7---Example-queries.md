@@ -114,7 +114,7 @@ in the RESULT ITEMS tab.
 Alternatively, the dataset can be analyzed using an analysis tool such as GMQL. 
 By clicking on <img src="images/GMQL_button.png" width="70"> the user can retrieve the selection query
 ready to be pasted in [GMQL interface](www.gmql.eu) where results can be aggregated by patient using operations
-such as JOIN or GROUP BY. For more details please refer to the system [documentation](http://www.bioinformatics.deib.polimi.it/genomic_computing/GMQLsystem/documentation.html).
+such as JOIN or GROUP BY. For more details please refer to the GMQL system [documentation](http://www.bioinformatics.deib.polimi.it/genomic_computing/GMQLsystem/documentation.html).
 
 
 ### Example 8 - using source specific metadata 
