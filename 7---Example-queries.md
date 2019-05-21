@@ -85,10 +85,10 @@ in order to find all metadata which contain these two words regardless of their 
 
 The result of the search follows:
 ![example_6_kv](images/example_6_kv.png "example_6_kv")
-We do not report the result in the Original key-value table since it is not of interest for this case 
-(as all matches are found in long file paths describing the submitted file name).
-We instead select the value "optimal idr thresholded peaks" which can be also found in the Content Type drop-down menu
-in the interface Data search part.
+
+We do not report the result in the Original key-value pairs table, since it is not of interest for this case 
+(as there all matches are found in long file paths describing the submitted file name).
+We instead select, in the Genomic Conceptual Model table, the value "optimal idr thresholded peaks", which can be also found in the Content Type drop-down menu in the interface Data search part.
 Once we apply this further filter, we observe the selected query: 
 `value: 'idr%peaks', exact: false, gcm: {"content_type":["optimal idr thresholded peaks"]}, pairs: {}`,
 that has narrowed down the result set to 933 items.
