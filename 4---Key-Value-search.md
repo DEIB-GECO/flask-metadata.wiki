@@ -43,9 +43,9 @@ The **Original key-value pairs** section shows the following results:
 
 ![key_search_original](images/key_search_original.png "key_search_original")
 
-We only show the first 5 results, while from the interface it is possible to visualize all 38 by choosing 
+Here, we only show the first 5 results, while from the interface it is possible to visualize all 38 by choosing 
 'All' in the 'Rows per page:' option at the bottom of the table.
-For each key we indicate the number of distinct values available for that key. The user can visualize and select values of interest by clicking on <img src="images/values_button.png" width="35">.
+For each key, we indicate the number of distinct values available for that key. The user can visualize and select values of interest by clicking on <img src="images/values_button.png" width="35">.
 As an example, we show the result of clicking on the values related to the key `biospecimen__admin__disease_code`.
 
 ![key_search_original_values](images/key_search_original_values.png "key_search_original_values")
