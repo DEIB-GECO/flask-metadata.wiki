@@ -28,7 +28,7 @@ Queries retrieve a list of items, which are processed region data files.
 
 ![data_search_table](images/data_search_table.png "data_search_table")
 
-The advanced semantic enrichment options (Synonym and Expanded) are applied only to some 
+The advanced data search semantic enrichment options (Synonym and Expanded) are applied only to some 
 of the attributes in the shown table. These have been annotated using specialized ontologies.
 Precisely, we currently support enrichment on: Content type, Platform, Tissue, Cell/Cell line, Disease, Ethnicity, Species, Technique, Feature, and Target.
 
