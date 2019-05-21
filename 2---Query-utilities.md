@@ -16,7 +16,7 @@ If the query is downloaded, it corresponds to:
 `{"gcm":{"disease":["prostate adenocarcinoma"],"assembly":["grch38"]},"type":"original","kv":{}}`, where:
 * _gcm_ contains the query selected in the [Data search](3---Data-search) table (upper part of the interface);
 * _type_ corresponds to the radio button choice, possibly 'Original', 'Synonym', or 'Expanded';
-* _kv_ contains the query selected in the [Key-Value](4---Key-Value-search) section (below the Data search interface section).
+* _kv_ contains the query selected in the [Key-Value](4---Key-Value-search) section (below the Data search table).
 
 The resulting found items are visualized in the [Results visualization](5---Results-visualization) table at the bottom of the page. 
 In the case of Example 1, items from three different sources are retrieved (GDC, 4778 items; ENCODE, 41 items; CISTROME, 2 items). 
