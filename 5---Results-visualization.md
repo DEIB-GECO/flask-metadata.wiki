@@ -37,8 +37,7 @@ contributing to a single item.
 In the specific example, rows are 8740 in the aggregated mode, while 8757 in the replicated mode, 
 meaning that there are items derived from multiple technical or biological replicates.
 
-The <img src="images/SORT_FIELD_button.png" width="60"> button allows to re-organize the table visualization by selecting/deselecting
-fields to be visualized or hidden and by drag-and-dropping the attributes in different positions.
+The <img src="images/SORT_FIELD_button.png" width="60"> button allows to re-organize the table visualization by selecting/deselecting fields to be visualized or hidden and by drag-and-dropping the attributes in different table columns.
 
 For each item, when available, we provide the following fields:
 
