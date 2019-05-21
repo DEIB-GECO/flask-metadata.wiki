@@ -5,7 +5,7 @@ are present in most of them (sometimes just for specific data types, e.g., 'Targ
 We allow to set three different levels of semantic enrichment:
 ![data_search](images/data_search.png "data_search")
 * Original: searches using metadata unchanged from the original data sources;
-* Synonym: searches using original metadata plus related ontological terms synonyms;
+* Synonym: searches using original metadata plus related ontological term synonyms;
 * Expanded: searches using original metadata, ontological terms, and their hypernyms and hyponyms.
 
 The field **Selected query** is dynamically compiled to show in a single point which values have 
