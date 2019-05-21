@@ -22,7 +22,7 @@ The query to be performed is:
 
 `{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }`.
 
-The result are 8 items from ENCODE and a big number of items (478 + 960) from the TCGA and GDC (which includes TCGA in GRCh38 assembly).
+The result includes 8 items from ENCODE and a big number of items (478 + 960) from the TCGA and GDC (which includes TCGA in GRCh38 assembly).
 
 ### Example 3 - synonym enriched search
 Let us suppose we are interested in retrieving data from a ChIP-seq experiment performed on the cell line GM12878; data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
