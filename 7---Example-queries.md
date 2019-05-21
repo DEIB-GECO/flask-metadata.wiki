@@ -125,7 +125,7 @@ First, we are able to select from the Data source module:
 `source: ['roadmap epigenomics'], technique: ['dnase-seq'], cell: ['h1 cells']`
 obtaining a result set of 5 items.
 
-Meaning to further filter the set, we perform other selections with the Key-value module.
+Meaning to further filter the set, we perform other selections with the Key-value search module.
 We show such filters in the following image:
 
 ![example_8_kv](images/example_8_kv.png "example_8_kv")
