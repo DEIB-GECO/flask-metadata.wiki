@@ -93,7 +93,7 @@ Note that, when a key value search is running with a specific string, until eith
 button is clicked, all other search options are disabled (specifically the upper Data search part and the 
 Key-value search bar). This is necessary to prevent inconsistencies in the shown results.
 
-Once the choice is accepted, it is registered in the **Selected query** panel.
+Once the choice is accepted, it is registered as a **Selected query** panel.
 As an example, we show the one corresponding to the first key-search described in this page.
 
 ![selected_query_kv](images/selected_query_kv.png "selected_query_kv")
@@ -106,7 +106,7 @@ A previously applied search can later be dismissed by pressing the <img src="ima
 
 #### Query composition
 
-This part of the interface interface allows to choose multiple keys and values at a time. 
+This part of the interface allows to choose multiple keys and values at a time. 
 Note that, at each single search session (i.e., one **Selected query** panel), multiple selected 
 key-value pairs are intended as _alternative_.
 Key-value pairs selected in different search sessions, instead, are intended as _coexisting_ conditions in the resulting item set.
