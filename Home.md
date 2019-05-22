@@ -9,17 +9,15 @@ The search server interface is composed by modules, described in the following p
 
 ![screencapture_frames](images/screencapture_frames.png "screencapture_frames")
 
-1. [Top menu bar](1---Top-menu-bar)
-1. [Query utilities](2---Query-utilities)
+1. [Top menu bar](1---Top-menu-bar):
+we provide buttons to navigate between the different provided services and documentation.
+1. [Query utilities](2---Query-utilities):
+we provide functionalities to handle queries.
 1. [Data search](3---Data-search):
-in this part we provide the search functionality over structured data. 
-We display well-curated attributes (specifically the ones of the Genomic Conceptual Model), whose content can be set on three levels: 
-the original one, 
-the one containing synonyms and alternative syntax, 
-and the one with ontological expansion.
+in this part we provide the search functionality over structured data. We display well-curated attributes (specifically the ones of the Genomic Conceptual Model), whose content can be set on three levels: 
+the original one, the one containing synonyms and alternative syntax, and the one with ontological expansion.
 1. [Key-value search](4---Key-Value-search):
-this part we provide the possibility to search using key-value metadata, 
-as it was retrieved from original sources.
+this part we provide the possibility to search using key-value metadata, as it was retrieved from original sources.
 1. [Results visualization](5---Results-visualization):
 below the two search parts, we show the results of the input queries, available in three different visualizations tabs.
 
