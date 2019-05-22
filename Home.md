@@ -1,15 +1,14 @@
 The Repository Viewer is an integrated metadata-based semantic search server for genomic datasets.
 Welcome to the Wiki Page of our project!
 
-The interface structure is explained in the following picture:
+We work within the [GeCo](http://www.bioinformatics.deib.polimi.it/geco/?home) (Data Driven Genomic Computing) group to improve genomic data interoperability.
+In this specific project, we gather metadata from multiple heterogeneous sources (e.g., ENCODE, TCGA, Roadmap Epigenomics) and integrate them in a unified view using the Genomic Conceptual Model, i.e., a conceptual schema for metadata, that summarizes the most important metadata information shared between different genomic data sources.
+The interface allows to specify filters, i.e., specific values for attributes such as "technique" or "data type" and retrieve a list of available genomic items that match the search. Items are typically files of genomic regions containing coordinates and their properties. 
 
-![screencapture_red](images/screencapture_red.png "screencapture_red")
+The search server interface is composed by modules, described in the following picture:
 
-1. The 
- 
+![screencapture_frames](images/screencapture_frames.png "screencapture_frames")
 
-
-The search server interface is composed by modules, described in the following pages:
 1. [Top menu bar](1---Top-menu-bar)
 1. [Query utilities](2---Query-utilities)
 1. [Data search](3---Data-search)
@@ -34,6 +33,8 @@ Search results can be exploited using the procedures described in the [Use resul
 A number of interesting queries are described in the [Example queries](7---Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
 
 All services used in the interface are implemented using our [Repo-Viewer RESTful API](http://geco.deib.polimi.it/repo-viewer/api).
+
+If you are interested in our data integration pipeline, which builds the database that feeds the Repo-Viewer, please refer to [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) project.
 
 ### Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari |
