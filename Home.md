@@ -11,22 +11,21 @@ The search server interface is composed by modules, described in the following p
 
 1. [Top menu bar](1---Top-menu-bar)
 1. [Query utilities](2---Query-utilities)
-1. [Data search](3---Data-search)
-1. [Key-value search](4---Key-Value-search)
-1. [Results visualization](5---Results-visualization)
-
-The most critical aspect of the interface is the interplay between the [Data search](3---Data-search), 
-the [Key-value search](4---Key-Value-search), and the [Results visualization](5---Results-visualization) parts.
-
-In the upper part (Data search) we provide the search functionality over structured data. 
+1. [Data search](3---Data-search):
+in this part we provide the search functionality over structured data. 
 We display well-curated attributes (specifically the ones of the Genomic Conceptual Model), whose content can be set on three levels: 
 the original one, 
 the one containing synonyms and alternative syntax, 
 and the one with ontological expansion.
-Below, in the Key-Value search part, we provide the possibility to search using key-value metadata, 
+1. [Key-value search](4---Key-Value-search):
+this part we provide the possibility to search using key-value metadata, 
 as it was retrieved from original sources.
-The two parts can be used independently from each other or together to produce articulated interplays.
-At the bottom (Results visualization) we show the results of the input queries. 
+1. [Results visualization](5---Results-visualization):
+below the two search parts, we show the results of the input queries, available in three different visualizations tabs.
+
+The most critical aspect of the interface is the interplay between the [Data search](3---Data-search), 
+the [Key-value search](4---Key-Value-search), and the [Results visualization](5---Results-visualization) parts.
+The two parts can be used independently from each other or together to produce articulated interplays. The results are updated at each change in the two search parts.
 
 Search results can be exploited using the procedures described in the [Use results](6---Use-results) page.
 
