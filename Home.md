@@ -5,10 +5,7 @@ The interface structure is explained in the following picture:
 
 ![screencapture_red](images/screencapture_red.png "screencapture_red")
 
-* A. jddjd
-* B. dkdkdk
-* C. kkd
-* D. jdj
+1. The 
  
 
 
