@@ -19,7 +19,7 @@ The most critical aspect of the interface is the interplay between the [Data sea
 the [Key-value search](4---Key-Value-search), and the [Results visualization](5---Results-visualization) parts.
 
 In the upper part (Data search) we provide the search functionality over structured data. 
-We display well-curated attributes, whose content can be set on three levels: 
+We display well-curated attributes (specifically the ones of the Genomic Conceptual Model), whose content can be set on three levels: 
 the original one, 
 the one containing synonyms and alternative syntax, 
 and the one with ontological expansion.
