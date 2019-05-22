@@ -1,8 +1,12 @@
 The Repository Viewer is an integrated metadata-based semantic search server for genomic datasets.
 Welcome to the Wiki Page of our project!
 
-Its structure is explained in the picture below
-![screencapture](images/screencapture.png "screencapture")
+The interface structure is explained in the following picture:
+
+![screencapture_red](images/screencapture_red.png "screencapture_red")
+
+1. The 
+ 
 
 
 The search server interface is composed by modules, described in the following pages:
