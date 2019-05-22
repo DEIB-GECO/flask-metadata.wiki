@@ -11,7 +11,7 @@ In the [Key-Value search](4---Key-Value-search) section, to trigger changes in t
 At the bottom of the page we provide results section. 
 The blue bar presents three different tabs to the user:
 * SOURCE COUNT: lists the number of items aggregated by origin data source;
-* DATASET COUNT: lists number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/));
+* DATASET COUNT: lists the number of items aggregated by dataset in which they are stored in our system (the user can process these datasets by using our GMQL engine at: [GenoMetric Query Language interface](http://genomic.elet.polimi.it/gmql-rest/));
 * RESULT ITEMS: shows a description of the found items, each one corresponding to a genomic region data file.
 
 ### RESULT ITEMS
@@ -30,15 +30,14 @@ Following/previous pages can be visualized using the left/right arrows.
 The Replicated/Aggregated options are available to distinguish between two types of visualization.
 In both, each row refers to one item:
 * in the **aggregated view**, in case the item is derived from multiple Replicates/Biosamples/Donors,
-some attributes may have multiple values concatenated the pipe "\|" symbol;
+some attributes may have multiple values concatenated by the pipe "\|" symbol;
 * in the **replicated view** there is one row for each different Replicate (and consequently Biosample/Donor) 
 contributing to a single item.
 
 In the specific example, rows are 8740 in the aggregated mode, while 8757 in the replicated mode, 
-meaning that there items derived from multiple technical or biological replicates.
+meaning that there are items derived from multiple technical or biological replicates.
 
-The <img src="images/SORT_FIELD_button.png" width="60"> button allows to re-organize the table visualization by selecting/deselecting
-fields to be visualized or hidden and by drag-and-dropping the attributes in different positions.
+The <img src="images/SORT_FIELD_button.png" width="60"> button allows to re-organize the table visualization by selecting/deselecting fields to be visualized or hidden and by drag-and-dropping the attributes in different table columns.
 
 For each item, when available, we provide the following fields:
 
@@ -80,7 +79,7 @@ number segments”, “gene expression quantification”)
 - Project Name: the project context in which items are created
 - Source Page: link (or more links) to view the page related to the item on the original source
 
-Not available by default, but selectable through the <img src="images/SORT_FIELD_button.png" width="60"> button
+Not available by default, but selectable through the <img src="images/SORT_FIELD_button.png" width="60"> button,
 we make available also:
 - Biological Replicate Number: progressive number of biosample on which the experimental protocol was performed
 - Technical Replicate Number: progressive number of distinct replicates from the same biosample (each treated identically)
@@ -111,7 +110,7 @@ derive from two technical replicates. This explains the mismatch of 17 rows betw
 ### SOURCE COUNT
 This tab shows the number of items aggregated by source name.
 Results can be ordered by Source name or Count number of available items.
-For the example query, 150 items are available from CISTROME datasets, 26 from ENCODE datasets, and 8564 from the TCGA datasets.
+For the example query, 150 items are available from Cistrome datasets, 26 from ENCODE datasets, and 8564 from the TCGA datasets.
 
 <img src="images/source_count_new.png" width="600">
 

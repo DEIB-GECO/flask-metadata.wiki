@@ -1,4 +1,4 @@
-Repo-Viewer is an integrated metadata-based semantic search server for genomic datasets.
+The Repository Viewer is an integrated metadata-based semantic search server for genomic datasets.
 Welcome to the Wiki Page of our project!
 
 The search server interface is composed by modules, described in the following pages:
