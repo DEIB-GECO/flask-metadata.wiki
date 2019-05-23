@@ -1,6 +1,6 @@
 The **Data search** section serves as a primary tool for querying the repository.
-It is based on the choice of a restricted number of attributes which are considered relevant for many genomic sources and
-are present in most of them (sometimes just for specific data types, e.g., 'Target' and 'Antibody' are only available in ChIP-seq data).
+It is based on the choice of a restricted number of attributes which are considered relevant for many genomic sources and are present in most of them (sometimes just for specific data types, e.g., 'Target' and 'Antibody' are only available in ChIP-seq data).
+The available attributes and their organization are explained in the [Genomic Conceptual Model (GCM)](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf) paper, which introduces the conceptualization of our integration effort.
 
 We allow to set three different levels of semantic enrichment:
 ![data_search](images/data_search.png "data_search")
