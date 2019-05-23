@@ -2,7 +2,7 @@ The Repository Viewer is an integrated metadata-based semantic search server for
 Welcome to the Wiki Page of our project!
 
 We work within the [GeCo](http://www.bioinformatics.deib.polimi.it/geco/?home) (Data Driven Genomic Computing) group to improve genomic data interoperability.
-In this specific project, we gather metadata from multiple heterogeneous sources (e.g., ENCODE, TCGA, Roadmap Epigenomics) and integrate them in a unified view using the Genomic Conceptual Model, i.e., a conceptual schema for metadata, that summarizes the most important metadata information shared between different genomic data sources.
+In this specific project, we gather metadata from multiple heterogeneous sources (e.g., ENCODE, TCGA, Roadmap Epigenomics) and integrate them in a unified view using the [Genomic Conceptual Model (GCM)](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf), i.e., a conceptual schema for metadata, that summarizes the most important metadata information shared between different genomic data sources.
 The interface allows to specify filters, i.e., specific values for attributes such as "technique" or "data type" and retrieve a list of available genomic items that match the search. Items are typically files of genomic regions containing coordinates and their properties. 
 
 The search server interface is composed by modules, described in the following picture:
