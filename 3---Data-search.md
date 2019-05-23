@@ -59,17 +59,17 @@ the query will return  an empty result set.
 <img src="images/CLEAR_age_button.png" width="60"> resets the filter on age and deletes it from the current query.
 
 #### Synonym search
-Note that when we input the query `cell: [ 'imr-90']` using the 'Synonym' option, 
+Note that when we input the query `cell: [ 'imr-90']` using the '**Synonym**' option, 
 we find the same results as if we input 
 `cell: ['imr-90','imr90','imr90 fetal lung fibroblasts cell line']`
-using the 'Original' option. 
+using the '**Original**' option. 
 This simple case shows the benefit of using the 'Synonym' option, which uses alternative spellings, 
 wordings, and terms to express the same concept.
 
 #### Expanded search
-The 'Original' option, the query `tissue: ['intestine']` does not retrieve any item (i.e., there are no items annotated with this specific string directly in the data sources). However, a number of values which contain this string are available (i.e., 'gi intestine', 'small intestine', 'fetal large intestine', 'fetal small intestine').
+When we input the query `tissue: ['intestine']` using the '**Original**' option, we cannot retrieve any item (i.e., there are no items annotated with this specific string directly in the data sources). However, a number of values which contain this string are available (i.e., 'gi intestine', 'small intestine', 'fetal large intestine', 'fetal small intestine').
  
-Instead, when we input the query `tissue: ['intestine']` using the 'Expanded' option, we find 10,415 items.
+Instead, when we input the query `tissue: ['intestine']` using the '**Expanded**' option, we find 10,415 items.
 These many items could have been alternatively retrieved by specifying the query:
 `tissue: ['colon', 'rectum', 'sigmoid colon', 'small intestine', 'transverse colon', 'rectal mucosa', 'duodenum', 'colon crypt', 'peyer''s patch', 'fetal large intestine', 'duodenum mucosa', 'fetal small intestine', 'gi colon', 'gi intestine', 'gi duodenum', 'gi rectum', 'colonic mucosa']` using the 'Original' option.
 This simple case shows the benefit of using the 'Expanded' option, which allows to select items annotated with hyponyms and parts of the specified concept.
