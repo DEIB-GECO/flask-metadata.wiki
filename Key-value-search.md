@@ -1,7 +1,8 @@
+What if the search possibilities enabled by the [Data Search](Data-search) section are not enough?
+
 The **Key-value search** section, just below the Data search section, allows searching data without 
-having a previous knowledge of the attribute names and data content (i.e., of the [Genomic Conceptual Model](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf) which stands behind the integration effort). 
-Thus, we provide this additional tool for the user who wants to explore the original data in its entirety.
-Alternatively, it can be employed to further refine an already active [Data search](Data-search).
+having previous knowledge of the attribute names and data content (i.e., of the [Genomic Conceptual Model](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf), which stands behind the integration effort). This is an additional tool for the user who wants to explore the original data in its entirety.
+Alternatively, the **Key-value search** section can be employed to further refine an already active [Data search](Data-search).
   
 ![key_value_search](images/key_value_search.png "key_value_search")
   
