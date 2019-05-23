@@ -56,8 +56,7 @@ Let us suppose we are interested in retrieving data from intestine tissue (or pa
 
 If we perform the following query:
 
-`tissue: ['intestine'], assembly: ['hg19'], file_format: ['broadpeak']` in `Expanded` mode
-
+`tissue: ['intestine'], assembly: ['hg19'], file_format: ['broadpeak']` in `Expanded` mode, 
 we retrieve 3 items from ENCODE and 71 items from Roadmap Epigenomics.
 
 Items can be easily browsed from the "RESULT ITEMS" tab. From the Tissue column it can be observed that we retrieved items originally annotated with the following related values: 'GI COLON', 'GI DUODENUM', 'GI INTESTINE', 'GI RECTUM', and 'Peyer's patch'.
