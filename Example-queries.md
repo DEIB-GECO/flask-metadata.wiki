@@ -36,7 +36,7 @@ If we perform the following query:
 
 we retrieve 6 items from ENCODE and 11 items from Roadmap Epigenomics.
 
-
+<img src="images/gm12878.png" width="500">
 
 In particular, 6 are stored in the dataset HG19_ENCODE_BROAD_2019_01, and 11 are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
 
