@@ -1,7 +1,7 @@
 The **Key-value search** section, just below the Data search section, allows searching data without 
 having a previous knowledge of the attribute names and data content. 
 We provide this additional tool for the user who wants to explore the original data in its entirety.
-Alternatively, it can be employed to further refine an already active [Data search](3---Data-search).
+Alternatively, it can be employed to further refine an already active [Data search](Data-search).
   
 ![key_value_search](images/key_value_search.png "key_value_search")
   
@@ -36,7 +36,7 @@ In this example, the **Genomic Conceptual Model** section shows the following re
 ![key_search_gcm](images/key_search_gcm.png "key_search_gcm")
 
 Note that this is an informative table, listing the resulting keys that can be found in the Genomic Conceptual Model. 
-These attributes should indeed be queried using the upper part of the interface, i.e., the [Data search](3---Data-search) section.
+These attributes should indeed be queried using the upper part of the interface, i.e., the [Data search](Data-search) section.
 As a further information we indicate the number of distinct values available for that attribute and list the first random ten.
 
 The **Original key-value pairs** section shows the following results:
@@ -72,7 +72,7 @@ In this example, the **Genomic Conceptual Model** section shows the following re
 
 This table lists the resulting key-value pairs retrieved in the curated metadata.
 
-These attributes could also be queried using the upper part of the interface, i.e., the [Data search](3---Data-search) section.
+These attributes could also be queried using the upper part of the interface, i.e., the [Data search](Data-search) section.
 As a further information we indicate the number of items which feature that pair in their metadata.
 
 The **Original key-value pairs** section shows the following results:
