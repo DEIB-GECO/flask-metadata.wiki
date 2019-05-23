@@ -1,12 +1,15 @@
+Please be aware that the repository is undergoing continuous improvements and new data ingestion. Therefore the examples hereby provided may at times provide outdated information, counts or figures. 
+We apologize in advance for such misalignments, which in any case should not compromise the clarity of the explanation.
+
 ### Example 1 - disease field content from multiple sources
 Let us suppose we are interested in data regarding prostate adenocarcinoma disorder.
 In particular we need data aligned to reference genome GRCh38.
 
 If we perform the following query:
 
-`{ "disease": [ "prostate adenocarcinoma" ], "assembly": [ "grch38" ] }`
+`disease: ['prostate adenocarcinoma'], assembly: ['grch38']` in `Original` mode
 
-we retrieve 2 items from CISTROME, 41 items from ENCODE,  and 4778 items from GDC (TCGA program) as it can be observed in the "SOURCE COUNT" tab. 
+we retrieve 2 items from CISTROME, 41 items from ENCODE,  and 4778 items from TCGA as it can be observed in the "SOURCE COUNT" tab. 
 <img src="images/prostate_adenocarcinoma.png" width="450">
 
 The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME (containing 2 samples/items), two different datasets from ENCODE (containing 4 and 37 samples/items, respectively), and 7 different datasets from GDC (TCGA program).
