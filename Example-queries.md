@@ -40,22 +40,24 @@ we retrieve 6 items from ENCODE and 11 items from Roadmap Epigenomics.
 
 In particular, 6 are stored in the dataset HG19_ENCODE_BROAD_2019_01, and 11 are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
 
-<img src="images/gm12878_ds.png" width="600">
+<img src="images/gm12878_ds.png" width="550">
 
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
-Note that equivalent results are achieved if we select `"cell": [ "gm12878" ]` instead of `"cell": [ "gm12878", "gm12878 lymphoblastoid cells" ]`, but enabling the `Synonym` option.
+Note that equivalent results are achieved if we select 
+* `cell: ['gm12878']` with the `Synonym` option
+* `cell: ['gm12878', 'gm12878 lymphoblastoid cells']` with the `Original` option.
 
-Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge graph; therefore, it is sufficient to specify one of the two to retrieve items related to both.
+Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge base; therefore, it is sufficient to specify one of the two to retrieve items related to both.
 
 ### Example 4 - experimental and annotation data
 Let us suppose we are interested in both exon quantification data and annotations about exons.
 
 By performing the query: 
 
-`{ "content_type": [ "exon", "exon quantifications" ] }`
+`content_type: ['exon', 'exon quantifications']` in `Original` mode
 
-the obtained results are 168 exon quantification items from ENCODE, 6 exon annotation items from GENCODE, and 2 exon annotation items from REFSEQ.
+the obtained results are 168 exon quantification items from ENCODE, 5 exon annotation items from GENCODE, 2 exon annotation items from REFSEQ, and 1 exon annotation item form Roadmap Epigenomics.
 <img src="images/exon.png" width="400">
 
 ### Example 5 - combined replicas
