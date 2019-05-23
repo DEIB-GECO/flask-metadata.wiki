@@ -33,7 +33,7 @@ All services used in the interface are implemented using our [Repo-Viewer RESTfu
 
 If you are interested in our data integration pipeline, which builds the database that feeds the Repo-Viewer, please refer to [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) project.
 
-Please be aware that the repository is continuously undergoing improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
+Please be aware that the repository is undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
 
 
 ### Website's browser compatibility
