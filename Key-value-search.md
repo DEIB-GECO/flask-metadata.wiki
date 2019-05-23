@@ -60,7 +60,7 @@ the tab which contains the related values, select 'All' in the 'Rows per page' o
 ![key_search_original_values_all_click](images/key_search_original_values_all_click.png "key_search_original_values_all_click")
 
  
-##### Value-search results
+#### Value-search results
 Value-search works in a very similar way as the key-search. 
 In both Genomic Conceptual Model part and Original key-value pairs part 
 we show all key-value pairs in which the value contains the input string (either in _exact_ or _non-exact_ match mode).
@@ -85,7 +85,7 @@ We only show the first 5 results, while from the interface it is possible to vis
 
 The user can select the proposed pairs one by one or, alternatively, all the pairs currently shown in the Genomic Conceptual Model table and in the Original key-value pairs table, by using the checkbox at the top left of each of the two tables, which automatically sets a check symbol on all rows.
 
-##### Saving the query
+#### Saving the query
 
 To make the choice finally effective, the user must press <img src="images/APPLY_button.png" width="60">.
 In case the choice needs to be reset, the user can press <img src="images/CANCEL_button.png" width="60">.
