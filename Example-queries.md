@@ -79,7 +79,7 @@ From the Data search module we select the following query:
 This first selection finds 4793 items as a result.
 
 We are not sure if the 'IDR' peaks information is available in this structured data part, 
-so we try and find it in the Key-Value search module.
+so we try and find it in the Key-value search module.
 We perform a search using the 'Value' option, in non-exact mode, and type in 'IDR%peaks'
 in order to find all metadata which contain these two words regardless of their distance in the string.
 

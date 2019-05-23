@@ -5,7 +5,7 @@ In the [Data search](Data-search) section, to trigger changes in the submitted q
 In other words, the results table is updated whenever the user either adds or removes a value by clicking on a 
 drop-down menu element or types/deletes text directly in the text field).
 
-In the [Key-Value search](Key-value-search) section, to trigger changes in the submitted query, the user needs to press 
+In the [Key-value search](Key-value-search) section, to trigger changes in the submitted query, the user needs to press 
 <img src="images/APPLY_button.png" width="60"> which consequently registers the choice.
 
 At the bottom of the page we provide results section. 
