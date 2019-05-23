@@ -14,7 +14,7 @@ For specific sources (e.g., Cistrome) these are not available yet---for those fi
 A bash command such as: `xargs -L 1 curl -J -O -L < files.txt` can then be used
 to download all the region data files on the user machine.
 - <img src="images/GMQL_button.png" width="70"> button to generate a GMQL query that
-can be used on the [GMQL system interface](www.gmql.eu).
+can be used on the [GMQL system interface](http://gmql.eu).
 
 For all three options, please be patient, if employed with big result sets: queries with many 
 results can result in longer waiting download times.
