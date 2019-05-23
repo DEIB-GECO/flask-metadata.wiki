@@ -58,6 +58,7 @@ By performing the query:
 `content_type: ['exon', 'exon quantifications']` in `Original` mode
 
 the obtained results are 168 items from ENCODE, 5 items from GENCODE, 2 items from REFSEQ, and 1 item from Roadmap Epigenomics.
+
 <img src="images/exon.png" width="400">
 
 ### Example 5 - combined replicas
