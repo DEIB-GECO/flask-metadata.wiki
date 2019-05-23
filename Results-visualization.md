@@ -64,6 +64,7 @@ number segments”, “gene expression quantification”)
 - Tissue: the multicellular component in its natural state, or provenance tissue of cell
 - Disease: the illness investigated within the sample
 - Healthy: true for healthy/normal/control samples, False for non-healthy/tumoral samples
+- Biosample ID: the identifier of the analyzed biological sample
 - Gender: the gender/sex of the individual
 - Age: the age of the individual from which the biological sample was derived (or cell line established).
 - Ethnicity: the ethnicity/race information of the individual
