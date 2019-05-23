@@ -143,6 +143,7 @@ We show such filters in the following image:
 Selecting the 'hotspot' pipeline, the 'open chromatin' feature, and the manually_curated__region_type = broad, reduces the set to 2 items.
 Then, we use the Key-search to find metadata that contain the 'fdr' word and chose to apply the manually_curated__fdr_threshold = 0.01 filter,
 which reduces our results to only one item.
+Notice that, if the user chooses the 'Replicated' visualization option in the RESULT ITEMS tab, 21 rows are visualized each containing the details of one of the biological replicates included in the retrieved item.
 
 We download the query to save this search for future use:
 
