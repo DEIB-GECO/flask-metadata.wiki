@@ -1,7 +1,7 @@
 What if the search possibilities enabled by the [Data Search](Data-search) section are not enough?
 
 The **Key-value search** section, just below the Data search section, allows searching data without 
-having previous knowledge of the attribute names and data content (i.e., of the [Genomic Conceptual Model](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf), which stands behind the integration effort). This is an additional tool for the user who wants to explore the original data in its entirety.
+having previous knowledge of the attribute names and data content (i.e., of the [Genomic Conceptual Model (GCM)](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf), which stands behind the integration effort). This is an additional tool for the user who wants to explore the original data in its entirety.
 Alternatively, the **Key-value search** section can be employed to further refine an already active [Data search](Data-search).
   
 ![key_value_search](images/key_value_search.png "key_value_search")
@@ -37,7 +37,7 @@ In this example, the **Genomic Conceptual Model** section shows the following re
 ![key_search_gcm](images/key_search_gcm.png "key_search_gcm")
 
 Note that this is an informative table, listing the resulting keys that can be found in the Genomic Conceptual Model. 
-These attributes should indeed be queried using the upper part of the interface, i.e., the [Data search](Data-search) section.
+These attributes should indeed be queried using the [Data search](Data-search) section (i.e., upper part of the interface).
 As a further information we indicate the number of distinct values available for that attribute and list the first random ten.
 
 The **Original key-value pairs** section shows the following results:
