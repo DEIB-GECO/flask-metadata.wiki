@@ -97,8 +97,8 @@ The result of the search follows:
 ![example_6_kv](images/example_6_kv.png "example_6_kv")
 
 We do not report the result in the Original key-value pairs table, since it is not of interest for this case 
-(as there all matches are found in long file paths describing the submitted file name).
-We instead select, in the Genomic Conceptual Model table, the value "optimal idr thresholded peaks", which can be also found in the Content Type drop-down menu in the interface Data search part.
+(as, in that section, all matches are found in long file paths describing the submitted file name).
+We instead select, in the Genomic Conceptual Model table, the value "optimal idr thresholded peaks", which can be also found in the Content Type drop-down menu in the [Data search](Data-search) part.
 Once we apply this further filter, we observe the selected query: 
 `value: 'idr%peaks', exact: false, gcm: {"content_type":["optimal idr thresholded peaks"]}, pairs: {}`,
 that has narrowed down the result set to 933 items.
@@ -106,7 +106,7 @@ that has narrowed down the result set to 933 items.
 ### Example 7 - combining different data types
 We would like to extract items of tumor patients affected by breast invasive carcinoma, 40 years old or younger. 
 We would like to combine data of gene expression, methylation levels and mutations for the same patients.
-In order for us to be able to analyze data together it should be all in the same assembly, let us select 'GRCh38'.
+In order for us to be able to analyze data together, it should be all in the same assembly, so let us select for example'GRCh38'.
 
 To this extent we can perform the selection:
 `disease: ['breast invasive carcinoma'], assembly: ['grch38'], data_type: ['gene expression quantification', 'methylation beta value', 'masked somatic mutation'], is_healthy: ['false'], age: {min_age: 9490, max_age: 14600, null: false}`
@@ -117,7 +117,7 @@ This results in 216 items, divided in three datasets as indicated in the DATASET
 ![example_7_dataset](images/example_7_dataset.png "example_7_dataset")
 
 In the RESULT ITEMS tab the user can sort fields and put the Donor ID column in the first positions. 
-This can be used to order the results based on the patient identification string.
+This can be used to sort the results based on the patient identification string.
 The user may then download these results using the <img src="images/DOWNLOAD_TABLE_button.png" width="100"> button
 in the RESULT ITEMS tab. 
 
@@ -131,7 +131,7 @@ such as JOIN or GROUP BY. For more details please refer to the GMQL system [docu
 We are insterested in DNase-seq hotspot broad open chromatin regions with a false discovery rate (fdr) threshold
 of at least 0.01 from Roadmap Epigenomics in normal H1 embryonic stem cells.
 
-First, we are able to select from the Data source module:
+First, we are able to select from the Data search part:
 `source: ['roadmap epigenomics'], technique: ['dnase-seq'], cell: ['h1 cells']`
 obtaining a result set of 5 items.
 
