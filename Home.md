@@ -9,25 +9,25 @@ The search server interface is composed by modules, described in the following p
 
 ![screencapture_frames](images/screencapture_frames.png "screencapture_frames")
 
-1. [Top menu bar](1---Top-menu-bar):
+1. [Top menu bar](Top-menu-bar):
 we provide buttons to navigate between the different provided services and documentation.
-1. [Query utilities](2---Query-utilities):
+1. [Query utilities](Query-utilities):
 we provide functionalities to handle queries.
-1. [Data search](3---Data-search):
+1. [Data search](Data-search):
 in this part we provide the search functionality over structured data. We display well-curated attributes (specifically the ones of the Genomic Conceptual Model), whose content can be set on three levels: 
 the original one, the one containing synonyms and alternative syntax, and the one with ontological expansion.
-1. [Key-value search](4---Key-Value-search):
+1. [Key-value search](Key-Value-search):
 this part we provide the possibility to search using key-value metadata, as it was retrieved from original sources.
-1. [Results visualization](5---Results-visualization):
+1. [Results visualization](Results-visualization):
 below the two search parts, we show the results of the input queries, available in three different visualizations tabs.
 
-The most critical aspect of the interface is the interplay between the [Data search](3---Data-search), 
-the [Key-value search](4---Key-Value-search), and the [Results visualization](5---Results-visualization) parts.
+The most critical aspect of the interface is the interplay between the [Data search](Data-search), 
+the [Key-value search](Key-value-search), and the [Results visualization](Results-visualization) parts.
 The two parts can be used independently from each other or together to produce articulated interplays. The results are updated at each change in the two search parts.
 
-Search results can be exploited using the procedures described in the [Use results](6---Use-results) page.
+Search results can be exploited using the procedures described in the [Use results](Use-results) page.
 
-A number of interesting queries are described in the [Example queries](7---Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
+A number of interesting queries are described in the [Example queries](Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
 
 All services used in the interface are implemented using our [Repo-Viewer RESTful API](http://geco.deib.polimi.it/repo-viewer/api).
 
