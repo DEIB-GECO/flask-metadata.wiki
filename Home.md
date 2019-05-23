@@ -1,4 +1,4 @@
-some text with a link <a href="http://www.google.com" target="blank">google</a>
+some text with a link <a href="http://www.google.com" target="http://www.google.com">google</a>
 
 
 The Repository Viewer is an integrated metadata-based semantic search server for genomic datasets.
