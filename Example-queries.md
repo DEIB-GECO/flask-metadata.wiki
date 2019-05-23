@@ -59,7 +59,7 @@ By performing the query:
 
 the obtained results are 168 items from ENCODE, 5 items from GENCODE, 2 items from REFSEQ, and 1 item from Roadmap Epigenomics.
 
-<img src="images/exon.png" width="400">
+<img src="images/exon.png" width="450">
 
 ### Example 5 - combined replicas
 Let us suppose we are interested in finding GRCh38 assembly items:
