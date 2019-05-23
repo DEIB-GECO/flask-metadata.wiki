@@ -9,10 +9,10 @@ If we perform the following query:
 
 `disease: ['prostate adenocarcinoma'], assembly: ['grch38']` in `Original` mode
 
-we retrieve 2 items from CISTROME, 41 items from ENCODE,  and 4778 items from TCGA as it can be observed in the "SOURCE COUNT" tab. 
+we retrieve 2 items from CISTROME, 41 items from ENCODE, and 4778 items from TCGA as it can be observed in the "SOURCE COUNT" tab. 
 <img src="images/prostate_adenocarcinoma.png" width="450">
 
-The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME (containing 2 samples/items), two different datasets from ENCODE (containing 4 and 37 samples/items, respectively), and 7 different datasets from GDC (TCGA program).
+The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME (containing 2 samples/items), two different datasets from ENCODE (containing 4 and 37 samples/items, respectively), and 7 different datasets from TCGA.
 
 <img src="images/prostate_adenocarcinoma_ds.png" width="600">
 
@@ -23,22 +23,22 @@ Let us suppose we are interested in analyzing copy number variation and RNA bind
 
 The query to be performed is:
 
-`{ "tissue": [ "adrenal gland" ], "feature": [ "copy number variation", "rna binding protein" ] }`.
+`tissue: ['adrenal gland'], feature: ['copy number variation', 'rna binding protein']` in `Original` mode.
 
-The result includes 8 items from ENCODE and a big number of items (478 + 960) from the TCGA and GDC (which includes TCGA in GRCh38 assembly).
+The result includes 8 items from ENCODE and a big number of items (1438) from TCGA (which includes both hg19 and GRCh38 assembly datasets).
 
 ### Example 3 - synonym enriched search
 Let us suppose we are interested in retrieving data from a ChIP-seq experiment performed on the cell line GM12878; data should be aligned to reference genome hg19 and the processed data format should be broadpeak.
 
 If we perform the following query:
 
-`{ "cell": [ "gm12878", "gm12878 lymphoblastoid cells" ], "assembly": [ "hg19" ], "format": [ "broadpeak" ], "technique": [ "chip-seq" ] }`
+`cell: ['gm12878'], assembly: ['hg19'], file_format: ['broadpeak'], technique: ['chip-seq']` in `Synonym` mode`
 
-we retrieve 8 items from ENCODE and 11 items from Roadmap Epigenomics.
+we retrieve 6 items from ENCODE and 11 items from Roadmap Epigenomics.
 
 <img src="images/gm12878.png" width="400">
 
-In particular, 8 are stored in the dataset HG19_ENCODE_BROAD_2018_12, and 11 are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
+In particular, 6 are stored in the dataset HG19_ENCODE_BROAD_2019_01, and 11 are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
 
 <img src="images/gm12878_ds.png" width="500">
 
