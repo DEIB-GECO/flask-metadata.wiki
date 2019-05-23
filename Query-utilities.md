@@ -15,7 +15,7 @@ drop-down fields.
 If the query is downloaded, it corresponds to:
 `{"gcm":{"disease":["prostate adenocarcinoma"],"assembly":["grch38"]},"type":"original","kv":{}}`, where:
 * _gcm_ contains the query selected in the [Data search](Data-search) section (upper part of the interface);
-* _type_ corresponds to the radio button choice, possibly 'Original', 'Synonym', or 'Expanded';
+* _type_ corresponds to the radio button choice, possibly `Original`, `Synonym`, or `Expanded`;
 * _kv_ contains the query selected in the [Key-value search](Key-value-search) section (below the Data search section).
 
 The resulting found items are visualized in the [Results visualization](Results-visualization) table at the bottom of the page. 

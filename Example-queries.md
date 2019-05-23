@@ -41,7 +41,7 @@ In particular, 8 are stored in the dataset HG19_ENCODE_BROAD_2018_12, and 11 are
 
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
-Note that equivalent results are achieved if we select `"cell": [ "gm12878" ]` instead of `"cell": [ "gm12878", "gm12878 lymphoblastoid cells" ]`, but enabling the "Synonym" option in the "General settings" area at the top of the interface.
+Note that equivalent results are achieved if we select `"cell": [ "gm12878" ]` instead of `"cell": [ "gm12878", "gm12878 lymphoblastoid cells" ]`, but enabling the `Synonym` option.
 
 Indeed, "gm12878" and "gm12878 lymphoblastoid cells" are stored as synonyms in our knowledge graph; therefore, it is sufficient to specify one of the two to retrieve items related to both.
 

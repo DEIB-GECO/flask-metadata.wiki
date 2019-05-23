@@ -4,9 +4,9 @@ The available attributes and their organization are explained in the [Genomic Co
 
 We allow to set three different levels of semantic enrichment:
 ![data_search](images/data_search.png "data_search")
-* Original: searches using metadata unchanged from the original data sources;
-* Synonym: searches using original metadata plus related ontological term synonyms;
-* Expanded: searches using original metadata, ontological terms, and their hypernyms and hyponyms.
+* `Original`: searches using metadata unchanged from the original data sources;
+* `Synonym`: searches using original metadata plus related ontological term synonyms;
+* `Expanded`: searches using original metadata, ontological terms, and their hypernyms and hyponyms.
 
 The field **Selected query** is dynamically compiled to show in a single point which values have 
 been selected in the table below. 
@@ -28,7 +28,7 @@ Queries retrieve a list of items, which are processed region data files.
 
 ![data_search_table](images/data_search_table.png "data_search_table")
 
-The advanced data search semantic enrichment options (Synonym and Expanded) are applied only to some 
+The advanced data search semantic enrichment options (`Synonym` and `Expanded`) are applied only to some 
 of the attributes in the shown table. These have been annotated using specialized ontologies.
 Precisely, we currently support enrichment on: Content type, Platform, Tissue, Cell/Cell line, Disease, Ethnicity, Species, Technique, Feature, and Target.
 
@@ -59,17 +59,17 @@ the query will return  an empty result set.
 <img src="images/CLEAR_age_button.png" width="50"> resets the filter on age and deletes it from the current query.
 
 #### Synonym search
-Note that when we input the query `cell: [ 'imr-90']` using the '**Synonym**' option, 
+Note that when we input the query `cell: [ 'imr-90']` using the `Synonym` option, 
 we find the same results as if we input 
 `cell: ['imr-90','imr90','imr90 fetal lung fibroblasts cell line']`
-using the '**Original**' option. 
-This simple case shows the benefit of using the 'Synonym' option, which uses alternative spellings, 
+using the `Original` option. 
+This simple case shows the benefit of using the `Synonym` option, which uses alternative spellings, 
 wordings, and terms to express the same concept.
 
 #### Expanded search
-When we input the query `tissue: ['intestine']` using the '**Original**' option, we cannot retrieve any item (i.e., there are no items annotated with this specific string directly in the data sources). However, a number of values which contain this string are available (i.e., 'gi intestine', 'small intestine', 'fetal large intestine', 'fetal small intestine').
+When we input the query `tissue: ['intestine']` using the `Original` option, we cannot retrieve any item (i.e., there are no items annotated with this specific string directly in the data sources). However, a number of values which contain this string are available (i.e., 'gi intestine', 'small intestine', 'fetal large intestine', 'fetal small intestine').
  
-Instead, when we input the query `tissue: ['intestine']` using the '**Expanded**' option, we find 10,415 items.
+Instead, when we input the query `tissue: ['intestine']` using the `Expanded` option, we find 10,415 items.
 These many items could have been alternatively retrieved by specifying the query:
-`tissue: ['colon', 'rectum', 'sigmoid colon', 'small intestine', 'transverse colon', 'rectal mucosa', 'duodenum', 'colon crypt', 'peyer''s patch', 'fetal large intestine', 'duodenum mucosa', 'fetal small intestine', 'gi colon', 'gi intestine', 'gi duodenum', 'gi rectum', 'colonic mucosa']` using the 'Original' option.
-This simple case shows the benefit of using the 'Expanded' option, which allows to select items annotated with hyponyms and parts of the specified concept.
+`tissue: ['colon', 'rectum', 'sigmoid colon', 'small intestine', 'transverse colon', 'rectal mucosa', 'duodenum', 'colon crypt', 'peyer''s patch', 'fetal large intestine', 'duodenum mucosa', 'fetal small intestine', 'gi colon', 'gi intestine', 'gi duodenum', 'gi rectum', 'colonic mucosa']` using the `Original` option.
+This simple case shows the benefit of using the `Expanded` option, which allows to select items annotated with hyponyms and parts of the specified concept.

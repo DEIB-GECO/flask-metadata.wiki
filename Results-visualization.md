@@ -16,7 +16,7 @@ The blue bar presents three different tabs to the user:
 
 ### RESULT ITEMS
 As an example, using the query
-`tissue: ['uterus'], assembly: ['grch38']` in 'Expanded' mode,
+`tissue: ['uterus'], assembly: ['grch38']` in `Expanded` mode,
  the obtained result is:
 
 ![result_taresult_table_newble](images/result_table_new2.png "result_table_new")
