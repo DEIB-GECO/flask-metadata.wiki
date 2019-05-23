@@ -32,7 +32,7 @@ Let us suppose we are interested in retrieving data from a ChIP-seq experiment p
 
 If we perform the following query:
 
-`cell: ['gm12878'], assembly: ['hg19'], file_format: ['broadpeak'], technique: ['chip-seq']` in `Synonym` mode`
+`cell: ['gm12878'], assembly: ['hg19'], file_format: ['broadpeak'], technique: ['chip-seq']` in `Synonym` mode
 
 we retrieve 6 items from ENCODE and 11 items from Roadmap Epigenomics.
 
@@ -40,7 +40,7 @@ we retrieve 6 items from ENCODE and 11 items from Roadmap Epigenomics.
 
 In particular, 6 are stored in the dataset HG19_ENCODE_BROAD_2019_01, and 11 are stored in the dataset HG19_ROADMAP_EPIGENOMICS_BROAD, as it can be observed in the "DATASET COUNT" tab. 
 
-<img src="images/gm12878_ds.png" width="500">
+<img src="images/gm12878_ds.png" width="600">
 
 Items can be easily browsed from the "RESULT ITEMS" tab. 
 
