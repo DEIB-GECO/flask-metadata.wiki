@@ -52,11 +52,11 @@ The age field needs particular attention as it works in a different way with res
 
 The user can specify a minimum age value, a maximum age value, and a temporal unit. 
 The N/D flag can be checked to include items where the age is not defined. 
-When the parameters are set, <img src="images/APPLY_age_button.png" width="60"> must be pressed to make the selection effective. 
+When the parameters are set, <img src="images/APPLY_age_button.png" width="50"> must be pressed to make the selection effective. 
 Under the Min.age (respectively Max.age) field we indicate (in grey small font) the minimum (respectively maximum) age value available in the currently selected dataset.
 If non-valid numbers are inserted (e.g., Min.age lower or Max.age higher than the shown boundaries), 
 the query will return  an empty result set. 
-<img src="images/CLEAR_age_button.png" width="60"> resets the filter on age and deletes it from the current query.
+<img src="images/CLEAR_age_button.png" width="50"> resets the filter on age and deletes it from the current query.
 
 #### Synonym search
 Note that when we input the query `cell: [ 'imr-90']` using the '**Synonym**' option, 
