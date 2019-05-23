@@ -1,4 +1,4 @@
-Every choice in the [Data search](Data-search) and the [Key-Value search](Key-value-search) sections
+Every choice in the [Data search](Data-search) and the [Key-value search](Key-value-search) sections
 impacts the visualization of the results at the bottom of the page.
 
 In the [Data search](Data-search) section, to trigger changes in the submitted query, it is sufficient to change values in the drop-down menus.
