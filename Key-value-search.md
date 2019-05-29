@@ -24,7 +24,9 @@ When used, this character has the meaning of "a string of any length and any cha
 For example, if we search 
 `tissue%type` with _non-exact match_ mode, we can retrieve these matching keys:
 
+<p align="center">
 <img src="images/modulo_search.png" width="400">
+</p>
 
 Note that the user may intend to search exactly the symbol '%', for example contained in URLs or percentage 
 levels specifications (e.g., 90-99%). In such case, the symbol needs to be escaped with a backslash, i.e., \\%.
