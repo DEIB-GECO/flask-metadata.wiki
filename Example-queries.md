@@ -140,7 +140,7 @@ such as JOIN or GROUP BY. For more details please refer to the GMQL system [docu
 
 
 ### Example 9 - using source specific metadata 
-We are insterested in DNase-seq hotspot broad open chromatin regions with a false discovery rate (fdr) threshold
+We are interested in DNase-seq hotspot broad open chromatin regions with a false discovery rate (fdr) threshold
 of at least 0.01 from Roadmap Epigenomics in normal H1 embryonic stem cells.
 
 First, we are able to select from the Data search part:
