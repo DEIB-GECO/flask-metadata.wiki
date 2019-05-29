@@ -10,7 +10,10 @@ If we perform the following query:
 `disease: ['prostate adenocarcinoma'], assembly: ['grch38']` in `Original` mode
 
 we retrieve 2 items from CISTROME, 41 items from ENCODE, and 4778 items from TCGA as it can be observed in the "SOURCE COUNT" tab. 
+
+<p align="center">
 <img src="images/prostate_adenocarcinoma.png" width="450">
+</p>
 
 The "DATASET COUNT" tab, instead shows that the items are stored in 1 dataset from CISTROME (containing 2 samples/items), two different datasets from ENCODE (containing 4 and 37 samples/items, respectively), and 7 different datasets from TCGA.
 
