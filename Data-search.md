@@ -40,7 +40,9 @@ In the following example, the user is choosing all items that have Data type of 
 "copy number segment" **or** "exon quantification", **and** that have Assembly "grch38" 
 **and** Tissue "kidney".
 
+<p align="center">
 <img src="images/conjunctive_disjunctive_new.png" width="400">
+</p>
 
 In this example the composed query is displayed as **Selected query** as follows:
 
