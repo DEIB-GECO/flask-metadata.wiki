@@ -113,12 +113,15 @@ This tab shows the number of items aggregated by source name.
 Results can be ordered by Source name or Count number of available items.
 For the example query, 150 items are available from Cistrome datasets, 26 from ENCODE datasets, and 8564 from the TCGA datasets.
 
+<p align="center">
 <img src="images/source_count_new.png" width="600">
-
+</p>
 
 ### DATASET COUNT
 This tab shows the number of items aggregated by dataset name.
 Results can be ordered by Dataset name or Count number of available items.
 The result for the example query is shown below:
 
+<p align="center">
 <img src="images/dataset_count_new.png" width="600">
+</p>
