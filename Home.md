@@ -3,7 +3,7 @@ Welcome to the Wiki Page of our project!
 
 We work within the [GeCo](http://www.bioinformatics.deib.polimi.it/geco/?home) (Data Driven Genomic Computing) group to improve genomic data interoperability.
 In this specific project, we gather metadata from multiple heterogeneous sources (e.g., ENCODE, TCGA, Roadmap Epigenomics) and integrate them in a unified view using the [Genomic Conceptual Model (GCM)](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf), i.e., a conceptual schema for metadata, that summarizes the most important metadata information shared between different genomic data sources.
-The Repository Viewer interface allows to specify filters, i.e., specific values for attributes such as "technique" or "data type" and retrieve a list of available genomic items that match the search. Items are typically files of genomic regions containing coordinates and their properties. 
+GenoSurf interface allows to specify filters, i.e., specific values for attributes such as "technique" or "data type" and retrieve a list of available genomic items that match the search. Items are typically files of genomic regions containing coordinates and their properties. 
 
 The search server interface is composed by modules, described in the following picture:
 
@@ -29,11 +29,11 @@ Search results can be exploited using the procedures described in the [Use resul
 
 A number of interesting queries are described in the [Example queries](Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
 
-All services used in the interface are implemented using our [Repo-Viewer RESTful API](http://geco.deib.polimi.it/repo-viewer/api).
+All services used in the interface are implemented using our [GenoSurf RESTful API](http://geco.deib.polimi.it/genosurf/api).
 
-If you are interested in our data integration pipeline, which builds the database that feeds the Repo-Viewer, please refer to [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) project.
+If you are interested in our data integration pipeline, which builds the database that feeds GenoSurf, please refer to [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) project.
 
-Please be aware that the repository is undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
+Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
 
 
 ### Website's browser compatibility
