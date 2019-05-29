@@ -1,5 +1,5 @@
 At the top of the interface the **Query** section presents a number of utilities to handle the query which is searched in the platform.
-![query_utilities](images/query_utilities"query_utilities")
+![query_utilities](images/query_utilities.png"query_utilities")
 It contains 4 buttons:
 * CLEAR 
 * MODIFY
