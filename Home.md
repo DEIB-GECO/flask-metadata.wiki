@@ -1,4 +1,4 @@
-[**GenoSurf**](http://geco.deib.polimi.it/genosurf/) is an integrated metadata-based semantic search server for genomic datasets.
+[**GenoSurf**](http://gmql.eu/genosurf/) is an integrated metadata-based semantic search server for genomic datasets.
 Welcome to the Wiki Page of our project!
 
 We work within the [GeCo](http://www.bioinformatics.deib.polimi.it/geco/?home) (Data Driven Genomic Computing) group to improve genomic data interoperability.
