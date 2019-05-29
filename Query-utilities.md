@@ -10,7 +10,7 @@ When the file is selected in the local file system and "Open" is pressed, the sy
 
 Moreover **Chose a predefined query**  is a drop-down menu with a number of interesting queries that demonstrate the usefulness of our interface. 
 
-<img src="images/predefined_queries.png" width="250">
+<img align="center" src="images/predefined_queries.png" width="250">
 
 
 As a special option, the user can also chose the "Clear Fields" predefined query which allows to reset the pre-existing 
