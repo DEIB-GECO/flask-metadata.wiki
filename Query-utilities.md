@@ -9,7 +9,7 @@ It contains 4 buttons:
 Moreover **Chose a predefined query**  is a drop-down menu with a number of interesting queries that demonstrate the usefulness of our interface. 
 
 <p align="center">
-<img align="left" src="images/predefined_queries.png" width="250">
+<img src="images/predefined_queries.png" width="250">
 </p>
 
 
