@@ -35,6 +35,9 @@ If you are interested in our data integration pipeline, which builds the databas
 
 Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
 
+**Video tutorials**
+If you wish to see the video tutorials of the interface, please visit [this link](https://youtu.be/7o6u0gi7owQ)
+
 
 ### Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari |
@@ -44,3 +47,6 @@ Please be aware that the data repository and interface are undergoing continuous
 | Windows 10 |	71.0.3578.98 |	64.0 |	not tested |	n/a |
 
 Note that IE11 and Safari 9 are supported only with polyfill, while IE9 / IE10 are not supported.
+
+
+
