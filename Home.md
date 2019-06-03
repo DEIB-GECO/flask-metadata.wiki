@@ -38,12 +38,13 @@ Please be aware that the data repository and interface are undergoing continuous
 ### Video tutorials
 If you wish to see the video tutorials of the interface, please visit these YouTube links:
 * [Simple Data Search](https://youtu.be/cjH0oXu3iyo)
+* [Query Utilities]()
 * [Using the Semantic Options]()
 * [Key-value Search]()
 * [Combine Data and Key-value Search Results]()
 * [Combine Query Conditions]()
-* [Query Utilities]()
 * [Get Cancer Data Divided by Patient]()
+* [Use GenoSurf Results in GMQL]()
 
 
 ### Website's browser compatibility
