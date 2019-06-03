@@ -35,8 +35,15 @@ If you are interested in our data integration pipeline, which builds the databas
 
 Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
 
-**Video tutorials**
-If you wish to see the video tutorials of the interface, please visit [this link](https://youtu.be/7o6u0gi7owQ)
+### Video tutorials
+If you wish to see the video tutorials of the interface, please visit these YouTube links:
+* [Simple Data Search](https://youtu.be/cjH0oXu3iyo)
+* [Using the Semantic Options]()
+* [Key-value Search]()
+* [Combine Data and Key-value Search Results]()
+* [Combine Query Conditions]()
+* [Query Utilities]()
+* [Get Cancer Data Divided by Patient]()
 
 
 ### Website's browser compatibility
