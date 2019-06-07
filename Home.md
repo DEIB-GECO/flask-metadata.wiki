@@ -50,9 +50,9 @@ If you wish to see the video tutorials of the interface, please visit these YouT
 ### Website's browser compatibility
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari | Opera |
 | --- | --- | --- | --- | --- |  --- |
-| Linux	CentOS 7 |	71.0.3578.98 |	64.0 |	n/a | n/a | not tested |
-| MacOS	HighSierra |	71.0.3578.98 | 64.0 |	n/a | 12.0.2 | 60.0.3255.160 |
-| Windows 10 |	71.0.3578.98 |	64.0 |	not tested | n/a | not tested |
+| Linux	CentOS 7 | 74.0.3729.169 | 67.0 | n/a | n/a | not tested |
+| MacOS	HighSierra | 74.0.3729.169 | 67.0 | n/a | 12.1.1 | 60.0.3255.160 |
+| Windows 10 | 74.0.3729.169 | 67.0 | not tested | n/a | not tested |
 
 Note that IE11 and Safari 9 are supported only with polyfill, while IE9 / IE10 are not supported.
 
