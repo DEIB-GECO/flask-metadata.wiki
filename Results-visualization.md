@@ -19,7 +19,7 @@ As an example, using the query
 `tissue: ['uterus'], assembly: ['grch38']` in `Expanded` mode,
  the obtained result is:
 
-![result_taresult_table_newble](images/result_table_new2.png "result_table_new")
+![result_table_new](images/result_table_new2.png "result_table_new")
 
 The count of visible items (in the example, 8740) is shown in the bottom right corner of the page 
 (also visible when the page is scrolled up). 
