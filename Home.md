@@ -39,11 +39,11 @@ Please be aware that the data repository and interface are undergoing continuous
 If you wish to see the video tutorials of the interface, please visit these YouTube links:
 * [Simple Data Search](https://www.youtube.com/watch?v=cjH0oXu3iyo&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=1)
 * [Query Utilities](https://www.youtube.com/watch?v=utBTrarjDvM&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=3)
-* [Using the Semantic Options](https://youtu.be/1AySSLp4Ie4)
-* [Key-value Search](https://www.youtube.com/watch?v=1AySSLp4Ie4&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=5)
-* [Combine Data and Key-value Search Results](https://www.youtube.com/watch?v=xOoiH_dTjBE&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=7)
-* [Combine Query Conditions](https://www.youtube.com/watch?v=sqfmzxNS1kQ&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=9)
-* [Get Cancer Data Divided by Patient](https://www.youtube.com/watch?v=_Od2GV45p14&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=11)
+* [Using the Semantic Options](https://www.youtube.com/watch?v=1AySSLp4Ie4&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=5)
+* [Key-value Search](https://www.youtube.com/watch?v=xOoiH_dTjBE&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=7)
+* [Combine Data and Key-value Search Results](https://www.youtube.com/watch?v=sqfmzxNS1kQ&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=9)
+* [Combine Query Conditions](https://www.youtube.com/watch?v=_Od2GV45p14&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=11)
+* [Get Cancer Data Divided by Patient](https://www.youtube.com/watch?v=bzuGblTZKJU&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=13)
 * [Use GenoSurf Results in GMQL](https://www.youtube.com/watch?v=JH_Lh5qRPJQ&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=15)
 
 
