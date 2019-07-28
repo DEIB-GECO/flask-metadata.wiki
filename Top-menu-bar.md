@@ -8,4 +8,5 @@ All words are clickable:
 * **API** DOC: opens the API documentation
 * **WIKI**: opens this Wiki documentation
 * **VIDEOS**: opens a YouTube playlist of pedagogical videos teaching how to use GenoSurf with simple examples
+* **SURVEY**: opens a pedagogical survey to learn interactively to use the interface
 * **CONTACTS**: opens a page which summarizes our contact information and acknowledgements
