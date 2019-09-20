@@ -32,6 +32,7 @@ A number of interesting queries are described in the [Example queries](Example-q
 All services used in the interface are implemented using our [GenoSurf RESTful API](http://geco.deib.polimi.it/genosurf/api).
 
 If you are interested in our data integration pipeline, which builds the database that feeds GenoSurf, please refer to [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) project.
+Complete and evolving dumps of the database can be found [here](http://geco.deib.polimi.it/dump-genosurf/).
 
 Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
 
