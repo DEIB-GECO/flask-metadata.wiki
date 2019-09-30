@@ -25,3 +25,4 @@ The most critical aspect of the interface is the interplay between the [Data sea
 the [Key-value search](Key-value-search), and the [Results visualization](Results-visualization) parts.
 The two parts can be used independently from each other or together to produce articulated interplays. The results are updated at each change in the two search parts.
 
+Search results can be exploited using the procedures described in the [Use results](Use-results) page.
