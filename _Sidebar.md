@@ -6,9 +6,10 @@
 * [Data search](./Data-search)
 * [Key-value search](./Key-value-search)
 * [Results visualization](./Results-visualization)
+* [Use results](./Use-results)
 
 **Other useful information**
-* [Use results](./Use-results)
+
 * [Example queries](./Example-queries)
 * [Additional material](./Additional-material)
 
