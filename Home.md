@@ -26,3 +26,12 @@ the [Key-value search](Key-value-search), and the [Results visualization](Result
 The two parts can be used independently from each other or together to produce articulated interplays. The results are updated at each change in the two search parts.
 
 Search results can be exploited using the procedures described in the [Use results](Use-results) page.
+
+A number of interesting queries are described in the [Example queries](Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
+
+Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
+
+
+***
+
+**The [Additional Material](Additional-material) page contains other useful information (including GenoSurf API, data integration pipeline, changelog document, downloadable dumps of our database, video tutorial, browser compatibility).**
