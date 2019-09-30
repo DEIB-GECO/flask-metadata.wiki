@@ -7,7 +7,7 @@ If you are interested in our data integration pipeline, which builds the databas
 
 ***
 ### **GenoMetric Query Language**
-In the [GeCo group](http://www.bioinformatics.deib.polimi.it/geco/?home), we previously proposed a paradigm shift in genomic data management, based on the Genomic Data Model (GDM, [paper](https://www.ncbi.nlm.nih.gov/pubmed/27637471)) for mediating existing data formats and on the GenoMetric Query Language (GMQL, [paper](https://academic.oup.com/bioinformatics/article/31/12/1881/213797)) for supporting, at a high level of abstraction, data extraction and the most common data-driven computations required by tertiary data analysis of Next Generation Sequencing datasets. In this recent [paper](https://academic.oup.com/bioinformatics/article/35/5/729/5067860), we present a new GMQL-based system with enhanced accessibility, portability, scalability and performance.
+In the [GeCo group](http://www.bioinformatics.deib.polimi.it/geco/?home), we previously proposed a paradigm shift in genomic data management, based on the Genomic Data Model (GDM, [paper](https://www.ncbi.nlm.nih.gov/pubmed/27637471)) for mediating existing data formats and on the GenoMetric Query Language (GMQL, [paper](https://academic.oup.com/bioinformatics/article/31/12/1881/213797)) for supporting, at a high level of abstraction, data extraction and the most common data-driven computations required by tertiary data analysis of Next Generation Sequencing datasets. In this recent [paper](https://academic.oup.com/bioinformatics/article/35/5/729/5067860), we present a new GMQL-based system with enhanced accessibility, portability, scalability and performance. The interface is available for use at [GMQL](http://gmql.eu/gmql-rest/). 
 GenoSurf works is strictly coupled with GMQL: all queries on GenoSurf return a select query which can be used directly on GMQL interface to perform tertiary analysis queries on that genomic dataset.
 
 ***
@@ -17,7 +17,7 @@ Complete dumps of the database can be found [here](http://geco.deib.polimi.it/du
 
 ***
 ### **Video tutorials**
-If you wish to see the video tutorials of the interface, please visit these YouTube links:
+If you wish to see the video tutorials of the interface, please visit our whole YouTube [playlist](https://www.youtube.com/watch?v=cjH0oXu3iyo&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501), or these single YouTube links:
 * [Simple Data Search](https://www.youtube.com/watch?v=cjH0oXu3iyo&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=1)
 * [Query Utilities](https://www.youtube.com/watch?v=utBTrarjDvM&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=3)
 * [Using the Semantic Options](https://www.youtube.com/watch?v=1AySSLp4Ie4&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=5)
