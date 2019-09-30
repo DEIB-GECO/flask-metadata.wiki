@@ -1,6 +1,3 @@
-
-A number of interesting queries are described in the [Example queries](Example-queries) page and made available in the interface in the drop-down menu "Predefined queries".
-
 All services used in the interface are implemented using our [GenoSurf RESTful API](http://geco.deib.polimi.it/genosurf/api).
 
 If you are interested in our data integration pipeline, which builds the database that feeds GenoSurf, please refer to [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) project.
