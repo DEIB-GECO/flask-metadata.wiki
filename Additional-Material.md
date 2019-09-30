@@ -17,7 +17,7 @@ Complete dumps of the database can be found [here](http://geco.deib.polimi.it/du
 
 ***
 ### **Video tutorials**
-If you wish to see the video tutorials of the interface, please visit our whole YouTube [playlist](https://www.youtube.com/watch?v=cjH0oXu3iyo&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501), or these single YouTube links:
+If you wish to see the video tutorials of the interface, please visit the [GenoSurf Youtube Playlist](https://www.youtube.com/watch?v=cjH0oXu3iyo&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501). Alternatively, you can choose among these YouTube links:
 * [Simple Data Search](https://www.youtube.com/watch?v=cjH0oXu3iyo&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=1)
 * [Query Utilities](https://www.youtube.com/watch?v=utBTrarjDvM&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=3)
 * [Using the Semantic Options](https://www.youtube.com/watch?v=1AySSLp4Ie4&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=5)
