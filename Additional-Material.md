@@ -1,15 +1,21 @@
 **API**
-***
 All services used in the interface are implemented using our [GenoSurf RESTful API](http://geco.deib.polimi.it/genosurf/api).
 
+***
+**Integration pipeline**
 If you are interested in our data integration pipeline, which builds the database that feeds GenoSurf, please refer to [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) project.
 
+***
+**Track changes and DB dumps**
 The [Changelog](https://github.com/DEIB-GECO/Metadata-Manager/wiki/Changelog) page collects relevant changes concerning the content of the metadata database produced as a result of Metadata-Manager project, which is queried by GenoSurf.
 Complete dumps of the database can be found [here](http://geco.deib.polimi.it/dump-genosurf/).
 
+***
+**Disclaimer**
 Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
 
-### Video tutorials
+***
+**Video tutorials**
 If you wish to see the video tutorials of the interface, please visit these YouTube links:
 * [Simple Data Search](https://www.youtube.com/watch?v=cjH0oXu3iyo&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=1)
 * [Query Utilities](https://www.youtube.com/watch?v=utBTrarjDvM&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=3)
@@ -20,8 +26,8 @@ If you wish to see the video tutorials of the interface, please visit these YouT
 * [Get Cancer Data Divided by Patient](https://www.youtube.com/watch?v=bzuGblTZKJU&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=13)
 * [Use GenoSurf Results in GMQL](https://www.youtube.com/watch?v=JH_Lh5qRPJQ&list=PLfWxoOMC6swIJ2Fzd9qQR-PVYfaP3C501&index=15)
 
-
-### Website's browser compatibility
+***
+**Website's browser compatibility**
 | OS Version | Chrome | Firefox | Microsoft Edge | Safari | Opera |
 | --- | --- | --- | --- | --- |  --- |
 | Linux	CentOS 7 | 74.0.3729.169 | 67.0 | n/a | n/a | not tested |
