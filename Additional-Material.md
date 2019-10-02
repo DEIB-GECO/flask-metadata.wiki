@@ -3,10 +3,9 @@ All services used in the interface are implemented using our [GenoSurf RESTful A
 
 ***
 ### **Jupyter Notebooks applications**
-We provide simple examples to exploit the GenoSurf APIs. 
+We provide simple examples to exploit the GenoSurf APIs in our [Jupyter Notebooks](https://github.com/DEIB-GECO/flask-metadata/tree/master/examples).
 Practical questions can be answered, for example: “Get items from same biological sample aligned to different assemblies” or “Get items of same patient with different tissue health conditions”.
 Results can be further employed for data analysis as they are in the form of Python DataFrames.
-[Link](TODO)
 
 ***
 ### **Integration pipeline**
