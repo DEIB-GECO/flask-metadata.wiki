@@ -12,6 +12,7 @@
 
 **Useful resources**
 * [GenoSurf RESTful API](http://geco.deib.polimi.it/genosurf/api)
+* [Jupyter Notebooks applications](TODO)
 * [Metadata-Manager project](https://github.com/DEIB-GECO/Metadata-Manager/)
 * [GMQL interface](http://gmql.eu/gmql-rest/)
 * [Changelog](https://github.com/DEIB-GECO/Metadata-Manager/wiki/Changelog)
