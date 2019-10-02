@@ -34,4 +34,4 @@ Please be aware that the data repository and interface are undergoing continuous
 
 ***
 
-**The [Additional Material](Additional-material) page contains other useful information (including GenoSurf API, data integration pipeline, changelog document, downloadable dumps of our database, video tutorial, browser compatibility).**
+**The [Additional Material](Additional-material) page contains other useful information (including GenoSurf API, Jupyter Notebooks of example applications, data integration pipeline, changelog document, downloadable dumps of our database, video tutorial, browser compatibility).**
