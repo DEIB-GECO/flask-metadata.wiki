@@ -2,6 +2,12 @@
 All services used in the interface are implemented using our [GenoSurf RESTful API](http://geco.deib.polimi.it/genosurf/api).
 
 ***
+### **Jupyter Notebooks applications**
+We provide simple examples to exploit the GenoSurf APIs. 
+Practical questions can be answered, for example: “Get items from same biological sample aligned to different assemblies” or “Get items of same patient with different tissue health conditions”.
+Results can be further employed for data analysis as they are in the form of Python DataFrames.
+
+***
 ### **Integration pipeline**
 If you are interested in our data integration pipeline, which builds the database that feeds GenoSurf, please refer to the [Metadata-Manager](https://github.com/DEIB-GECO/Metadata-Manager/) GitHub project.
 
