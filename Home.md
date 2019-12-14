@@ -37,7 +37,7 @@ Please be aware that the data repository and interface are undergoing continuous
 
 To aknowledge GenoSurf, please cite our recent paper:
 
-**Arif Canakoglu, Anna Bernasconi, Andrea Colombo, Marco Masseroli, Stefano Ceri, GenoSurf: metadata driven semantic search system for integrated genomic datasets, Database, Volume 2019, 2019, baz132, https://doi.org/10.1093/database/baz132**
+**Arif Canakoglu, Anna Bernasconi, Andrea Colombo, Marco Masseroli, Stefano Ceri. _GenoSurf: metadata driven semantic search system for integrated genomic datasets_. Database, Volume 2019, 2019, baz132, https://doi.org/10.1093/database/baz132**
 
 
 ***
