@@ -33,6 +33,12 @@ A number of interesting queries are described in the [Example queries](Example-q
 
 Please be aware that the data repository and interface are undergoing continuous improvements and new data ingestion. Therefore the documentation hereby provided may at times provide outdated information, counts or figures. We apologize in advance for such misalignments, which in any case should not compromise the clarity of this introductory guide.
 
+***
+
+To aknowledge GenoSurf, please cite our recent paper:
+
+**Arif Canakoglu, Anna Bernasconi, Andrea Colombo, Marco Masseroli, Stefano Ceri, GenoSurf: metadata driven semantic search system for integrated genomic datasets, Database, Volume 2019, 2019, baz132, https://doi.org/10.1093/database/baz132**
+
 
 ***
 
